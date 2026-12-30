@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09070d">
+  <meta name="description" content="Интерактивный обзор Sqr7. Исследуй вкладки и настрой интерфейс прямо в браузере.">
+  <title>Sqr7 — Interactive menu</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23120d1a'/%3E%3Cpath d='M44 19H26l-8 13h20l-8 13H12m8-13 8-13h24M30 45h18' fill='none' stroke='%23ae86ef' stroke-width='5' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="menu-data.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="wordmark" href="#overview" aria-label="Sqr7 — на главную">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M29 10H17l-6 10h15l-6 10H8m5-10 6-10h15M20 30h12"/></svg>
+      <span>Sqr7<span class="wordmark-dot">.</span></span>
+      <span class="edition">PROJECT</span>
+    </a>
+    <nav class="site-links" aria-label="Ссылки проекта">
+      <span class="live-pill"><i></i> Interactive preview</span>
+      <a href="https://discord.gg/6UcUgnzFJP" target="_blank" rel="noopener noreferrer">Discord <span aria-hidden="true">↗</span></a>
+      <a class="repository-link" href="https://github.com/Cruise124/sqr7-features" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main class="stage">
+    <div class="stage-caption"><span class="caption-line"></span><span>ТВОЁ МЕНЮ. ТВОИ НАСТРОЙКИ.</span><span class="caption-line"></span></div>
+    <section class="menu-shell" id="menu-shell" aria-label="Интерактивное меню Sqr7">
+      <aside class="sidebar" aria-label="Вкладки меню">
+        <button class="sidebar-brand" id="sidebar-toggle" title="Развернуть боковую панель" aria-label="Развернуть боковую панель" aria-expanded="false"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M29 10H17l-6 10h15l-6 10H8m5-10 6-10h15M20 30h12"/></svg><span class="sidebar-brand-name">Sqr7</span></button>
+        <div class="sidebar-tabs" id="sidebar-tabs" role="tablist" aria-label="Разделы Sqr7" aria-orientation="vertical"></div>
+        <div class="sidebar-bottom"><span class="status-dot"></span><span class="sidebar-bottom-label">Browser demo</span></div>
+      </aside>
+      <div class="workspace">
+        <header class="menu-header">
+          <div class="page-heading"><h1 id="page-title">Overview</h1><p id="page-description">Profile, session statistics and quick actions</p></div>
+          <div class="search-wrap"><span id="search-icon"></span><input id="search" type="search" placeholder="Поиск функций…" aria-label="Поиск по всем вкладкам" autocomplete="off" spellcheck="false"><kbd class="search-shortcut">Ctrl K</kbd></div>
+          <button class="icon-button" id="reset-demo" title="Сбросить демо" aria-label="Сбросить демо"></button>
+        </header>
+        <div class="page-scroll" id="page-scroll" tabindex="-1"><div id="page-content" role="tabpanel" aria-labelledby="page-title"></div></div>
+        <footer class="menu-footer"><span class="footer-mode"><i></i> ИНТЕРАКТИВНОЕ ДЕМО</span><span class="footer-brand">Sqr7 <b>/</b> PROJECT</span><span class="footer-count" id="footer-count"></span></footer>
+      </div>
+    </section>
+    <div class="below-menu"><p><span class="tiny-key">↵</span> Нажимай, переключай, настраивай. Изменения сохраняются в этом браузере.</p><span>Roblox не подключён</span></div>
+  </main>
+  <div class="toast-stack" id="toast-stack" role="status" aria-live="polite" aria-atomic="false"></div>
+  <dialog id="confirm-dialog"><form method="dialog"><span class="dialog-eyebrow">SQR7 / PREVIEW</span><h2>Начать с чистого листа?</h2><p>Настройки демо вернутся к исходным значениям. Сохранённые профили останутся.</p><div class="dialog-actions"><button value="cancel" class="secondary-button">Отмена</button><button value="reset" class="primary-button">Сбросить демо</button></div></form></dialog>
+  <input id="import-file" type="file" accept=".json,application/json" hidden>
+  <noscript><div class="noscript">Для интерактивного меню нужно включить JavaScript.</div></noscript>
+</body>
+</html>
