@@ -44,6 +44,15 @@
     info:'<circle cx="12" cy="12" r="9"/><path d="M12 11v6m0-10v.1"/>',
     bone:'<path d="M5 3c-3 0-4 4-1 5l12 12c1 3 5 2 5-1 3-1 2-5-1-5L8 2C7 0 4 1 5 3z"/>',
     circle:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/>',
+    'shield-check':'<path d="m12 3 8 3v6c0 5-4 8-8 10-4-2-8-5-8-10V6z"/><path d="m8 12 3 3 5-6"/>',
+    'mouse-pointer-2':'<path d="m3 3 7 18 3-8 8-3z"/>',
+    'map-pinned':'<path d="m3 10 5-2 7 3 6-2v11l-6 2-7-3-5 2zM8 9v10m7-8v11"/><path d="M16 5c0 3-4 6-4 6s-4-3-4-6a4 4 0 0 1 8 0z"/><circle cx="12" cy="5" r="1"/>',
+    timer:'<circle cx="12" cy="14" r="8"/><path d="M12 10v4l3 2M9 2h6m-3 0v4m6-1 2 2"/>',
+    move:'<path d="M12 3v18M3 12h18M9 6l3-3 3 3M9 18l3 3 3-3M6 9l-3 3 3 3m12-6 3 3-3 3"/>',
+    bot:'<rect x="4" y="7" width="16" height="14" rx="3"/><path d="M12 3v4M2 12v5m20-5v5M8 17h8"/><circle cx="8" cy="12" r="1"/><circle cx="16" cy="12" r="1"/>',
+    activity:'<path d="M2 12h5l3-8 4 16 3-8h5"/>',
+    radio:'<circle cx="12" cy="12" r="2"/><path d="M7 7a7 7 0 0 0 0 10m10-10a7 7 0 0 1 0 10M4 4a11 11 0 0 0 0 16M20 4a11 11 0 0 1 0 16"/>',
+    'message-square':'<path d="M21 15a3 3 0 0 1-3 3H8l-5 4V6a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3zM7 8h10M7 12h7"/>',
   };
   const aliases = { 'layout-dashboard':'grid','accessibility':'person','hand-grab':'hand','shield-half':'shield','user-round-check':'users','settings-2':'settings','contact':'user','chart-no-axes-combined':'chart','expand':'focus','wand-sparkles':'magic','droplets':'circle','shield-off':'shield','siren':'bell','life-buoy':'heart','sliders-vertical':'settings','cable':'network','navigation':'route','user-round-search':'users','workflow':'network','contact-round':'user','boxes':'box','pocket-knife':'magic','scan':'focus','puzzle':'box','users-round':'users','component':'box','cpu':'settings','list-todo':'settings','snowflake':'snow','scan-face':'user','droplet':'circle','aperture':'camera','scan-line':'focus','bell-ring':'bell','paintbrush':'palette','square-terminal':'terminal','ticket':'box','landmark':'grid','bot-message-square':'person','git-branch':'network','binary':'terminal','message-square-text':'terminal','chart-line':'chart','blocks':'box','shapes':'box','image-plus':'image','folder-input':'folder','folder-output':'folder','pentagon':'box','panels-top-left':'grid' };
   function icon(name, cls = '') { const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); s.setAttribute('viewBox','0 0 24 24'); s.setAttribute('aria-hidden','true'); if(cls) s.setAttribute('class',cls); s.innerHTML = shapes[aliases[name] || name] || shapes.box; return s; }
@@ -53,7 +62,8 @@
   const storageKey='sqr7.preview.v1', profilesKey='sqr7.preview.profiles.v1';
   const parseStored = (key, fallback) => { try { return JSON.parse(localStorage.getItem(key)) || fallback; } catch { return fallback; } };
   const saved = parseStored(storageKey,{});
-  const state = { values:{}, pane:saved.pane||{}, collapsed:saved.collapsed||{}, tab:saved.tab||data.tabs[0].id, query:'', expanded:Boolean(saved.expanded), started:Date.now(), lastAction:'Готов к настройке' };
+  const sameLayout = saved.sourceHash === data.sourceHash;
+  const state = { values:{}, pane:sameLayout ? saved.pane||{} : {}, collapsed:sameLayout ? saved.collapsed||{} : {}, tab:saved.tab||data.tabs[0].id, query:'', expanded:Boolean(saved.expanded), started:Date.now(), lastAction:'Готов к настройке' };
   let openPopover=null, capture=null, toastTimer=null;
   function normal(c,v) {
     if(c.kind==='toggle') return typeof v==='boolean' ? v : Boolean(c.default);
@@ -64,7 +74,7 @@
     return typeof v==='string'||typeof v==='number'?String(v):String(c.default??'');
   }
   for(const [id,c]of byId)state.values[id]=normal(c,saved.values?.[id] ?? c.default);
-  function persist(){try{localStorage.setItem(storageKey,JSON.stringify({values:state.values,tab:state.tab,pane:state.pane,collapsed:state.collapsed,expanded:state.expanded}));}catch{}}
+  function persist(){try{localStorage.setItem(storageKey,JSON.stringify({sourceHash:data.sourceHash,values:state.values,tab:state.tab,pane:state.pane,collapsed:state.collapsed,expanded:state.expanded}));}catch{}}
   function applyTheme(){for(const [id,name]of Object.entries({'demo-background':'--background','demo-main':'--main','demo-accent':'--accent','demo-outline':'--outline','demo-text':'--text'}))document.documentElement.style.setProperty(name,state.values[id]);const corner=all.find(c=>c.label==='Corner Radius');if(corner)document.documentElement.style.setProperty('--radius',value(corner)+'px');}
   function toast(message){const node=el('div',{class:'toast'},[icon('info'),el('span',{text:message})]);$('toast-stack').append(node);while($('toast-stack').children.length>3)$('toast-stack').firstElementChild.remove();setTimeout(()=>{node.classList.add('leaving');setTimeout(()=>node.remove(),200)},3300);}
   function setValue(c,v,quiet=false){state.values[c.id]=normal(c,v);state.lastAction=c.label;persist();applyTheme();updateStats();if(!quiet)toast(c.kind==='toggle'?`${c.label}: ${state.values[c.id]?'включено':'выключено'} в демо`:`${c.label}: настройка изменена`);}

@@ -204,4 +204,13 @@ if (unresolved.length) throw new Error('Unresolved UI hosts: ' + JSON.stringify(
 if (tabs.length !== 12 || seen.size < 240) throw new Error('Incomplete extraction: ' + tabs.length + ' tabs, ' + seen.size + ' controls; ' + JSON.stringify(controls.reduce((acc, c) => (acc[c.kind] = (acc[c.kind] || 0) + 1, acc), {})));
 const data = { brand: 'Sqr7', author: 'Cruise', version: 'Interactive preview', sourceHash: crypto.createHash('sha256').update(source).digest('hex'), tabs, stats: { tabs: tabs.length, controls: controls.filter(c => !['label', 'divider'].includes(c.kind)).length, sections: tabs.reduce((n, t) => n + t.sections.length, 0) } };
 fs.writeFileSync(path.join(__dirname, 'menu-data.js'), '/* UI metadata only. No Roblox code is executed here. */\nwindow.SQR7_MENU = ' + JSON.stringify(data, null, 2) + ';\n');
+// Version every asset URL so a deployed layout update is not mixed with cached metadata.
+const htmlPath = path.join(__dirname, 'index.html');
+let html = fs.readFileSync(htmlPath, 'utf8');
+for (const asset of ['styles.css', 'menu-data.js', 'app.js']) {
+  const revision = crypto.createHash('sha256').update(fs.readFileSync(path.join(__dirname, asset))).digest('hex').slice(0, 12);
+  const escapedAsset = asset.replace(/\./g, '\\.');
+  html = html.replace(new RegExp('(["\x27])' + escapedAsset + '(?:\\?v=[^"\x27]*)?\\1', 'g'), '"' + asset + '?v=' + revision + '"');
+}
+fs.writeFileSync(htmlPath, html);
 console.log(JSON.stringify({ ...data.stats, sourceHash: data.sourceHash, ids: seen.size }));

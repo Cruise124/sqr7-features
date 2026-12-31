@@ -23,7 +23,7 @@ With Node.js and the official Luau `luau-ast` tool installed, run:
 node build-menu.cjs "path/to/your-script.lua" "path/to/luau-ast.exe"
 ```
 
-Only `menu-data.js` is generated. The input Lua script is read as syntax data and is never executed or copied into the repository. Review and commit the updated metadata along with any desired interface changes.
+`menu-data.js` is generated and the asset revision links in `index.html` are refreshed to prevent stale browser caches. The input Lua script is read as syntax data and is never executed or copied into the repository. Review and commit the updated metadata and asset links along with any desired interface changes. Saved control values are retained by their IDs; obsolete panel positions are reset when the source layout changes.
 
 ## Project
 

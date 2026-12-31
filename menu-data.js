@@ -3,7 +3,7 @@ window.SQR7_MENU = {
   "brand": "Sqr7",
   "author": "Cruise",
   "version": "Interactive preview",
-  "sourceHash": "628d8c1e3536eb4800e7904d0ca3e12eb7299644e3a1f89e6f4bdbd755db7103",
+  "sourceHash": "183d0d35f9a331ad7cfbf505457d51879923fc0ef22bf318d0534ff2660caed9",
   "tabs": [
     {
       "kind": "page",
@@ -20,7 +20,7 @@ window.SQR7_MENU = {
           "side": "left",
           "controls": [
             {
-              "uid": "control-72",
+              "uid": "control-74",
               "kind": "divider",
               "id": "",
               "label": "Action",
@@ -38,7 +38,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-73",
+              "uid": "control-75",
               "kind": "label",
               "id": "",
               "label": "Welcome to Sqr7",
@@ -56,7 +56,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-74",
+              "uid": "control-76",
               "kind": "label",
               "id": "",
               "label": "Developer: TheLadtedC",
@@ -84,7 +84,7 @@ window.SQR7_MENU = {
           "side": "right",
           "controls": [
             {
-              "uid": "control-87",
+              "uid": "control-89",
               "kind": "label",
               "id": "",
               "label": "Current script version: v2",
@@ -102,7 +102,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-88",
+              "uid": "control-90",
               "kind": "label",
               "id": "",
               "label": "Last Grabber: -",
@@ -130,7 +130,7 @@ window.SQR7_MENU = {
           "side": "right",
           "controls": [
             {
-              "uid": "control-89",
+              "uid": "control-91",
               "kind": "button",
               "id": "",
               "label": "Close menu",
@@ -148,7 +148,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-90",
+              "uid": "control-92",
               "kind": "button",
               "id": "",
               "label": "Reconnect",
@@ -166,7 +166,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-91",
+              "uid": "control-93",
               "kind": "button",
               "id": "",
               "label": "Find another server",
@@ -203,7 +203,7 @@ window.SQR7_MENU = {
           "side": "left",
           "controls": [
             {
-              "uid": "control-75",
+              "uid": "control-77",
               "kind": "slider",
               "id": "Sqr7_S001",
               "label": "WalkSpeed",
@@ -222,7 +222,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-76",
+              "uid": "control-78",
               "kind": "slider",
               "id": "Sqr7_S002",
               "label": "JumpPower",
@@ -241,7 +241,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-78",
+              "uid": "control-80",
               "kind": "toggle",
               "id": "Sqr7_T001",
               "label": "WalkSpeed",
@@ -260,7 +260,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-79",
+              "uid": "control-81",
               "kind": "keybind",
               "id": "Sqr7_K001",
               "label": "Sqr7_K001",
@@ -277,10 +277,10 @@ window.SQR7_MENU = {
               "numeric": false,
               "visible": true,
               "defaultMode": "Toggle",
-              "attachTo": "control-78"
+              "attachTo": "control-80"
             },
             {
-              "uid": "control-80",
+              "uid": "control-82",
               "kind": "toggle",
               "id": "Sqr7_T002",
               "label": "JumpPower",
@@ -299,78 +299,10 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-81",
+              "uid": "control-83",
               "kind": "keybind",
               "id": "Sqr7_K002",
               "label": "Sqr7_K002",
-              "tooltip": "",
-              "default": "None",
-              "values": [],
-              "dynamicPlayers": false,
-              "multi": false,
-              "min": 0,
-              "max": 100,
-              "rounding": 0,
-              "suffix": "",
-              "placeholder": "",
-              "numeric": false,
-              "visible": true,
-              "defaultMode": "Toggle",
-              "attachTo": "control-80"
-            }
-          ],
-          "panes": []
-        },
-        {
-          "kind": "group",
-          "id": "section-5",
-          "name": "Flight",
-          "icon": "rocket",
-          "side": "right",
-          "controls": [
-            {
-              "uid": "control-77",
-              "kind": "slider",
-              "id": "Sqr7_S003",
-              "label": "Fly Speed",
-              "tooltip": "",
-              "default": 5,
-              "values": [],
-              "dynamicPlayers": false,
-              "multi": false,
-              "min": 1,
-              "max": 50,
-              "rounding": 0,
-              "suffix": "",
-              "placeholder": "",
-              "numeric": false,
-              "visible": true,
-              "defaultMode": "Toggle"
-            },
-            {
-              "uid": "control-82",
-              "kind": "toggle",
-              "id": "Sqr7_T003",
-              "label": "Fly",
-              "tooltip": "",
-              "default": false,
-              "values": [],
-              "dynamicPlayers": false,
-              "multi": false,
-              "min": 0,
-              "max": 100,
-              "rounding": 0,
-              "suffix": "",
-              "placeholder": "",
-              "numeric": false,
-              "visible": true,
-              "defaultMode": "Toggle"
-            },
-            {
-              "uid": "control-83",
-              "kind": "keybind",
-              "id": "Sqr7_K003",
-              "label": "Sqr7_K003",
               "tooltip": "",
               "default": "None",
               "values": [],
@@ -391,13 +323,81 @@ window.SQR7_MENU = {
         },
         {
           "kind": "group",
+          "id": "section-5",
+          "name": "Flight",
+          "icon": "rocket",
+          "side": "right",
+          "controls": [
+            {
+              "uid": "control-79",
+              "kind": "slider",
+              "id": "Sqr7_S003",
+              "label": "Fly Speed",
+              "tooltip": "",
+              "default": 5,
+              "values": [],
+              "dynamicPlayers": false,
+              "multi": false,
+              "min": 1,
+              "max": 50,
+              "rounding": 0,
+              "suffix": "",
+              "placeholder": "",
+              "numeric": false,
+              "visible": true,
+              "defaultMode": "Toggle"
+            },
+            {
+              "uid": "control-84",
+              "kind": "toggle",
+              "id": "Sqr7_T003",
+              "label": "Fly",
+              "tooltip": "",
+              "default": false,
+              "values": [],
+              "dynamicPlayers": false,
+              "multi": false,
+              "min": 0,
+              "max": 100,
+              "rounding": 0,
+              "suffix": "",
+              "placeholder": "",
+              "numeric": false,
+              "visible": true,
+              "defaultMode": "Toggle"
+            },
+            {
+              "uid": "control-85",
+              "kind": "keybind",
+              "id": "Sqr7_K003",
+              "label": "Sqr7_K003",
+              "tooltip": "",
+              "default": "None",
+              "values": [],
+              "dynamicPlayers": false,
+              "multi": false,
+              "min": 0,
+              "max": 100,
+              "rounding": 0,
+              "suffix": "",
+              "placeholder": "",
+              "numeric": false,
+              "visible": true,
+              "defaultMode": "Toggle",
+              "attachTo": "control-84"
+            }
+          ],
+          "panes": []
+        },
+        {
+          "kind": "group",
           "id": "section-6",
           "name": "Collision & traversal",
           "icon": "route",
           "side": "left",
           "controls": [
             {
-              "uid": "control-84",
+              "uid": "control-86",
               "kind": "toggle",
               "id": "Sqr7_T004",
               "label": "Infinite Jump",
@@ -416,7 +416,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-85",
+              "uid": "control-87",
               "kind": "toggle",
               "id": "Sqr7_T005",
               "label": "Noclip",
@@ -435,7 +435,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-86",
+              "uid": "control-88",
               "kind": "toggle",
               "id": "Sqr7_T006",
               "label": "Anti Fling",
@@ -454,7 +454,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-118",
+              "uid": "control-120",
               "kind": "toggle",
               "id": "Sqr7_T026",
               "label": "Water Walk",
@@ -499,7 +499,7 @@ window.SQR7_MENU = {
               "icon": "expand",
               "controls": [
                 {
-                  "uid": "control-92",
+                  "uid": "control-94",
                   "kind": "slider",
                   "id": "Sqr7_S004",
                   "label": "Throw Power",
@@ -518,7 +518,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-93",
+                  "uid": "control-95",
                   "kind": "toggle",
                   "id": "Sqr7_T007",
                   "label": "Use Power [PC Only]",
@@ -537,7 +537,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-94",
+                  "uid": "control-96",
                   "kind": "toggle",
                   "id": "Sqr7_T008",
                   "label": "Infinite Extend [PC Only]",
@@ -556,7 +556,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-95",
+                  "uid": "control-97",
                   "kind": "toggle",
                   "id": "Sqr7_T009",
                   "label": "Farther Reach",
@@ -575,7 +575,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-101",
+                  "uid": "control-103",
                   "kind": "toggle",
                   "id": "Sqr7_T015",
                   "label": "Infinite Grab",
@@ -602,7 +602,7 @@ window.SQR7_MENU = {
               "icon": "wand-sparkles",
               "controls": [
                 {
-                  "uid": "control-96",
+                  "uid": "control-98",
                   "kind": "toggle",
                   "id": "Sqr7_T010",
                   "label": "Kill Grab",
@@ -621,7 +621,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-97",
+                  "uid": "control-99",
                   "kind": "toggle",
                   "id": "Sqr7_T011",
                   "label": "Massless Grab",
@@ -640,7 +640,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-98",
+                  "uid": "control-100",
                   "kind": "toggle",
                   "id": "Sqr7_T012",
                   "label": "Ragdoll Grab",
@@ -659,7 +659,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-99",
+                  "uid": "control-101",
                   "kind": "toggle",
                   "id": "Sqr7_T013",
                   "label": "Noclip Grab",
@@ -678,7 +678,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-100",
+                  "uid": "control-102",
                   "kind": "toggle",
                   "id": "Sqr7_T014",
                   "label": "Kick Grab",
@@ -715,7 +715,7 @@ window.SQR7_MENU = {
               "icon": "pin",
               "controls": [
                 {
-                  "uid": "control-102",
+                  "uid": "control-104",
                   "kind": "toggle",
                   "id": "Sqr7_T016",
                   "label": "Anchor Grab",
@@ -734,7 +734,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-103",
+                  "uid": "control-105",
                   "kind": "color",
                   "id": "Sqr7_C002",
                   "label": "Sqr7_C002",
@@ -751,10 +751,10 @@ window.SQR7_MENU = {
                   "numeric": false,
                   "visible": true,
                   "defaultMode": "Toggle",
-                  "attachTo": "control-102"
+                  "attachTo": "control-104"
                 },
                 {
-                  "uid": "control-104",
+                  "uid": "control-106",
                   "kind": "color",
                   "id": "Sqr7_C001",
                   "label": "Sqr7_C001",
@@ -771,10 +771,10 @@ window.SQR7_MENU = {
                   "numeric": false,
                   "visible": true,
                   "defaultMode": "Toggle",
-                  "attachTo": "control-103"
+                  "attachTo": "control-105"
                 },
                 {
-                  "uid": "control-105",
+                  "uid": "control-107",
                   "kind": "toggle",
                   "id": "Sqr7_T017",
                   "label": "Auto Repair",
@@ -793,7 +793,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-106",
+                  "uid": "control-108",
                   "kind": "label",
                   "id": "",
                   "label": "Remove Anchor",
@@ -811,7 +811,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-107",
+                  "uid": "control-109",
                   "kind": "keybind",
                   "id": "Sqr7_K004",
                   "label": "Sqr7_K004",
@@ -828,10 +828,10 @@ window.SQR7_MENU = {
                   "numeric": false,
                   "visible": true,
                   "defaultMode": "Toggle",
-                  "attachTo": "control-106"
+                  "attachTo": "control-108"
                 },
                 {
-                  "uid": "control-108",
+                  "uid": "control-110",
                   "kind": "button",
                   "id": "",
                   "label": "Release all anchors",
@@ -876,7 +876,7 @@ window.SQR7_MENU = {
               "icon": "shield",
               "controls": [
                 {
-                  "uid": "control-109",
+                  "uid": "control-111",
                   "kind": "toggle",
                   "id": "Sqr7_T018",
                   "label": "Anti Grab",
@@ -895,7 +895,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-110",
+                  "uid": "control-112",
                   "kind": "toggle",
                   "id": "Sqr7_T019",
                   "label": "Anti Blob",
@@ -914,7 +914,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-113",
+                  "uid": "control-115",
                   "kind": "toggle",
                   "id": "Sqr7_T022",
                   "label": "Anti Ragdoll",
@@ -933,7 +933,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-114",
+                  "uid": "control-116",
                   "kind": "keybind",
                   "id": "Sqr7_K005",
                   "label": "Anti Ragdoll",
@@ -950,10 +950,10 @@ window.SQR7_MENU = {
                   "numeric": false,
                   "visible": true,
                   "defaultMode": "Toggle",
-                  "attachTo": "control-113"
+                  "attachTo": "control-115"
                 },
                 {
-                  "uid": "control-115",
+                  "uid": "control-117",
                   "kind": "toggle",
                   "id": "Sqr7_T023",
                   "label": "Anti Void",
@@ -980,7 +980,7 @@ window.SQR7_MENU = {
               "icon": "droplets",
               "controls": [
                 {
-                  "uid": "control-111",
+                  "uid": "control-113",
                   "kind": "toggle",
                   "id": "Sqr7_T020",
                   "label": "Anti Burn",
@@ -999,7 +999,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-112",
+                  "uid": "control-114",
                   "kind": "toggle",
                   "id": "Sqr7_T021",
                   "label": "Anti Explode",
@@ -1018,7 +1018,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-116",
+                  "uid": "control-118",
                   "kind": "toggle",
                   "id": "Sqr7_T024",
                   "label": "Anti Poison & Paint & Sticky",
@@ -1037,7 +1037,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-117",
+                  "uid": "control-119",
                   "kind": "toggle",
                   "id": "Sqr7_T025",
                   "label": "Anti Sticky (WD)",
@@ -1056,7 +1056,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-119",
+                  "uid": "control-121",
                   "kind": "toggle",
                   "id": "Sqr7_T027",
                   "label": "Anti Banana",
@@ -1075,7 +1075,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-125",
+                  "uid": "control-127",
                   "kind": "toggle",
                   "id": "Sqr7_T031",
                   "label": "Anti Airlock",
@@ -1102,7 +1102,7 @@ window.SQR7_MENU = {
               "icon": "atom",
               "controls": [
                 {
-                  "uid": "control-120",
+                  "uid": "control-122",
                   "kind": "toggle",
                   "id": "Sqr7_T028",
                   "label": "Anti Shuriken Lag",
@@ -1121,7 +1121,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-121",
+                  "uid": "control-123",
                   "kind": "toggle",
                   "id": "Sqr7_T029",
                   "label": "Fakepos",
@@ -1140,7 +1140,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-122",
+                  "uid": "control-124",
                   "kind": "keybind",
                   "id": "Sqr7_K006",
                   "label": "Fakepos",
@@ -1157,10 +1157,10 @@ window.SQR7_MENU = {
                   "numeric": false,
                   "visible": true,
                   "defaultMode": "Toggle",
-                  "attachTo": "control-121"
+                  "attachTo": "control-123"
                 },
                 {
-                  "uid": "control-123",
+                  "uid": "control-125",
                   "kind": "toggle",
                   "id": "Sqr7_T030",
                   "label": "Desync",
@@ -1179,7 +1179,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-124",
+                  "uid": "control-126",
                   "kind": "keybind",
                   "id": "Sqr7_K007",
                   "label": "Desync",
@@ -1196,10 +1196,10 @@ window.SQR7_MENU = {
                   "numeric": false,
                   "visible": true,
                   "defaultMode": "Toggle",
-                  "attachTo": "control-123"
+                  "attachTo": "control-125"
                 },
                 {
-                  "uid": "control-126",
+                  "uid": "control-128",
                   "kind": "toggle",
                   "id": "Sqr7_T032",
                   "label": "Anti Lag",
@@ -1218,7 +1218,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-127",
+                  "uid": "control-129",
                   "kind": "keybind",
                   "id": "Sqr7_K008",
                   "label": "Sqr7_K008",
@@ -1235,10 +1235,10 @@ window.SQR7_MENU = {
                   "numeric": false,
                   "visible": true,
                   "defaultMode": "Toggle",
-                  "attachTo": "control-126"
+                  "attachTo": "control-128"
                 },
                 {
-                  "uid": "control-128",
+                  "uid": "control-130",
                   "kind": "toggle",
                   "id": "Sqr7_T033",
                   "label": "Auto Anti Lag",
@@ -1275,7 +1275,7 @@ window.SQR7_MENU = {
               "icon": "shield-off",
               "controls": [
                 {
-                  "uid": "control-129",
+                  "uid": "control-131",
                   "kind": "dropdown",
                   "id": "Sqr7_D001",
                   "label": "Gucci Type",
@@ -1298,7 +1298,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-130",
+                  "uid": "control-132",
                   "kind": "toggle",
                   "id": "Sqr7_T034",
                   "label": "[GUCCI] Anti Grab",
@@ -1317,7 +1317,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-131",
+                  "uid": "control-133",
                   "kind": "keybind",
                   "id": "Sqr7_K009",
                   "label": "Gucci Anti Grab",
@@ -1333,7 +1333,7 @@ window.SQR7_MENU = {
                   "numeric": false,
                   "visible": true,
                   "defaultMode": "Toggle",
-                  "attachTo": "control-130"
+                  "attachTo": "control-132"
                 }
               ]
             },
@@ -1344,7 +1344,7 @@ window.SQR7_MENU = {
               "icon": "siren",
               "controls": [
                 {
-                  "uid": "control-132",
+                  "uid": "control-134",
                   "kind": "dropdown",
                   "id": "Sqr7_D002",
                   "label": "What Should Do",
@@ -1367,7 +1367,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-133",
+                  "uid": "control-135",
                   "kind": "toggle",
                   "id": "Sqr7_T035",
                   "label": "Auto Attack",
@@ -1404,7 +1404,7 @@ window.SQR7_MENU = {
               "icon": "life-buoy",
               "controls": [
                 {
-                  "uid": "control-134",
+                  "uid": "control-136",
                   "kind": "toggle",
                   "id": "Sqr7_T036",
                   "label": "Anti Kick",
@@ -1423,7 +1423,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-135",
+                  "uid": "control-137",
                   "kind": "toggle",
                   "id": "Sqr7_T037",
                   "label": "Break PCLD",
@@ -1442,7 +1442,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-136",
+                  "uid": "control-138",
                   "kind": "toggle",
                   "id": "Sqr7_T038",
                   "label": "Auto Reset",
@@ -1461,7 +1461,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-137",
+                  "uid": "control-139",
                   "kind": "toggle",
                   "id": "Sqr7_T039",
                   "label": "Auto Leave",
@@ -1480,7 +1480,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-138",
+                  "uid": "control-140",
                   "kind": "toggle",
                   "id": "Sqr7_T040",
                   "label": "Anti PhysicsRepRootPart",
@@ -1499,7 +1499,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-139",
+                  "uid": "control-141",
                   "kind": "slider",
                   "id": "Sqr7_S005",
                   "label": "Anti PhysicsRep: freeze delay",
@@ -1526,7 +1526,7 @@ window.SQR7_MENU = {
               "icon": "sliders-vertical",
               "controls": [
                 {
-                  "uid": "control-140",
+                  "uid": "control-142",
                   "kind": "divider",
                   "id": "",
                   "label": "Action",
@@ -1544,7 +1544,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-141",
+                  "uid": "control-143",
                   "kind": "slider",
                   "id": "Sqr7_S006",
                   "label": "Auto Leave Sensitivity",
@@ -1571,7 +1571,7 @@ window.SQR7_MENU = {
               "icon": "cable",
               "controls": [
                 {
-                  "uid": "control-142",
+                  "uid": "control-144",
                   "kind": "dropdown",
                   "id": "Sqr7_D003",
                   "label": "Anti Network Item",
@@ -1626,7 +1626,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-143",
+                  "uid": "control-145",
                   "kind": "slider",
                   "id": "Sqr7_S007",
                   "label": "Anti Network Delay",
@@ -1645,7 +1645,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-144",
+                  "uid": "control-146",
                   "kind": "slider",
                   "id": "Sqr7_S008",
                   "label": "Transparency",
@@ -1664,7 +1664,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-145",
+                  "uid": "control-147",
                   "kind": "toggle",
                   "id": "Sqr7_T041",
                   "label": "Anti Network",
@@ -1683,7 +1683,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-146",
+                  "uid": "control-148",
                   "kind": "keybind",
                   "id": "Sqr7_K010",
                   "label": "Sqr7_K010",
@@ -1700,7 +1700,7 @@ window.SQR7_MENU = {
                   "numeric": false,
                   "visible": true,
                   "defaultMode": "Toggle",
-                  "attachTo": "control-145"
+                  "attachTo": "control-147"
                 }
               ]
             }
@@ -1714,7 +1714,7 @@ window.SQR7_MENU = {
           "side": "right",
           "controls": [
             {
-              "uid": "control-147",
+              "uid": "control-149",
               "kind": "dropdown",
               "id": "Sqr7_D004",
               "label": "Select Spawn Point",
@@ -1736,7 +1736,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-148",
+              "uid": "control-150",
               "kind": "toggle",
               "id": "Sqr7_T042",
               "label": "Custom Spawn Point",
@@ -1755,7 +1755,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-149",
+              "uid": "control-151",
               "kind": "divider",
               "id": "",
               "label": "Action",
@@ -1773,7 +1773,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-150",
+              "uid": "control-152",
               "kind": "dropdown",
               "id": "Sqr7_D005",
               "label": "TP Places",
@@ -1795,7 +1795,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-151",
+              "uid": "control-153",
               "kind": "toggle",
               "id": "Sqr7_T043",
               "label": "Loop TP",
@@ -1814,7 +1814,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-152",
+              "uid": "control-154",
               "kind": "keybind",
               "id": "Sqr7_K011",
               "label": "Sqr7_K011",
@@ -1831,7 +1831,7 @@ window.SQR7_MENU = {
               "numeric": false,
               "visible": true,
               "defaultMode": "Toggle",
-              "attachTo": "control-151"
+              "attachTo": "control-153"
             }
           ],
           "panes": []
@@ -1853,7 +1853,7 @@ window.SQR7_MENU = {
           "side": "left",
           "controls": [
             {
-              "uid": "control-153",
+              "uid": "control-155",
               "kind": "dropdown",
               "id": "Sqr7_D006",
               "label": "Selected players",
@@ -1876,7 +1876,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-155",
+              "uid": "control-157",
               "kind": "label",
               "id": "",
               "label": "Pick player under cursor",
@@ -1894,7 +1894,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-156",
+              "uid": "control-158",
               "kind": "keybind",
               "id": "Sqr7_K012",
               "label": "Sqr7_K012",
@@ -1911,10 +1911,10 @@ window.SQR7_MENU = {
               "numeric": false,
               "visible": true,
               "defaultMode": "Toggle",
-              "attachTo": "control-155"
+              "attachTo": "control-157"
             },
             {
-              "uid": "control-157",
+              "uid": "control-159",
               "kind": "button",
               "id": "",
               "label": "Clear targets",
@@ -1936,7 +1936,7 @@ window.SQR7_MENU = {
         },
         {
           "kind": "tabbox",
-          "id": "section-26",
+          "id": "section-27",
           "name": "Loop Targets",
           "icon": "box",
           "side": "left",
@@ -1944,12 +1944,12 @@ window.SQR7_MENU = {
           "panes": [
             {
               "kind": "pane",
-              "id": "pane-27",
+              "id": "pane-28",
               "name": "Action setup",
               "icon": "workflow",
               "controls": [
                 {
-                  "uid": "control-167",
+                  "uid": "control-168",
                   "kind": "dropdown",
                   "id": "Sqr7_D009",
                   "label": "Action",
@@ -1972,7 +1972,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-168",
+                  "uid": "control-169",
                   "kind": "slider",
                   "id": "Sqr7_S009",
                   "label": "Lift height",
@@ -1991,7 +1991,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-169",
+                  "uid": "control-170",
                   "kind": "divider",
                   "id": "",
                   "label": "Action",
@@ -2009,7 +2009,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-170",
+                  "uid": "control-171",
                   "kind": "toggle",
                   "id": "Sqr7_T049",
                   "label": "Run selected action",
@@ -2033,7 +2033,7 @@ window.SQR7_MENU = {
         },
         {
           "kind": "tabbox",
-          "id": "section-28",
+          "id": "section-29",
           "name": "TargetInteraction",
           "icon": "box",
           "side": "right",
@@ -2041,12 +2041,12 @@ window.SQR7_MENU = {
           "panes": [
             {
               "kind": "pane",
-              "id": "pane-29",
+              "id": "pane-30",
               "name": "Character",
               "icon": "contact-round",
               "controls": [
                 {
-                  "uid": "control-171",
+                  "uid": "control-172",
                   "kind": "toggle",
                   "id": "Sqr7_T050",
                   "label": "Ragdoll Target",
@@ -2065,7 +2065,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-172",
+                  "uid": "control-173",
                   "kind": "toggle",
                   "id": "Sqr7_T051",
                   "label": "Banana Ragdoll",
@@ -2087,12 +2087,12 @@ window.SQR7_MENU = {
             },
             {
               "kind": "pane",
-              "id": "pane-30",
+              "id": "pane-31",
               "name": "Objects",
               "icon": "boxes",
               "controls": [
                 {
-                  "uid": "control-173",
+                  "uid": "control-174",
                   "kind": "toggle",
                   "id": "Sqr7_T052",
                   "label": "Steal Anti Kick",
@@ -2111,7 +2111,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-174",
+                  "uid": "control-175",
                   "kind": "toggle",
                   "id": "Sqr7_T053",
                   "label": "Steal Holdables",
@@ -2130,7 +2130,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-175",
+                  "uid": "control-176",
                   "kind": "toggle",
                   "id": "Sqr7_T054",
                   "label": "Auto Destroy Gucci",
@@ -2154,13 +2154,13 @@ window.SQR7_MENU = {
         },
         {
           "kind": "group",
-          "id": "section-31",
+          "id": "section-32",
           "name": "Additional actions",
           "icon": "wand-sparkles",
           "side": "right",
           "controls": [
             {
-              "uid": "control-154",
+              "uid": "control-156",
               "kind": "toggle",
               "id": "Sqr7_T044",
               "label": "Auto Line Lag",
@@ -2179,7 +2179,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-176",
+              "uid": "control-177",
               "kind": "toggle",
               "id": "Sqr7_T055",
               "label": "Anti Invisible",
@@ -2198,7 +2198,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-177",
+              "uid": "control-178",
               "kind": "toggle",
               "id": "Sqr7_T056",
               "label": "Banana All",
@@ -2217,7 +2217,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-178",
+              "uid": "control-179",
               "kind": "toggle",
               "id": "Sqr7_T057",
               "label": "Auto Explode Bombs",
@@ -2249,13 +2249,13 @@ window.SQR7_MENU = {
       "sections": [
         {
           "kind": "group",
-          "id": "section-32",
+          "id": "section-33",
           "name": "Pose selection",
           "icon": "drama",
           "side": "left",
           "controls": [
             {
-              "uid": "control-179",
+              "uid": "control-180",
               "kind": "dropdown",
               "id": "Sqr7_D010",
               "label": "Select Player",
@@ -2278,7 +2278,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-180",
+              "uid": "control-181",
               "kind": "dropdown",
               "id": "Sqr7_D011",
               "label": "Poses",
@@ -2303,7 +2303,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-181",
+              "uid": "control-182",
               "kind": "toggle",
               "id": "Sqr7_T058",
               "label": "Use Clone",
@@ -2322,7 +2322,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-182",
+              "uid": "control-183",
               "kind": "toggle",
               "id": "Sqr7_T059",
               "label": "Apply Pose",
@@ -2345,13 +2345,13 @@ window.SQR7_MENU = {
         },
         {
           "kind": "group",
-          "id": "section-33",
+          "id": "section-34",
           "name": "Body editor",
           "icon": "scan",
           "side": "right",
           "controls": [
             {
-              "uid": "control-183",
+              "uid": "control-184",
               "kind": "dropdown",
               "id": "Sqr7_D012",
               "label": "Body Parts",
@@ -2377,7 +2377,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-184",
+              "uid": "control-185",
               "kind": "slider",
               "id": "Sqr7_S010",
               "label": "Head Rot X",
@@ -2396,7 +2396,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-185",
+              "uid": "control-186",
               "kind": "slider",
               "id": "Sqr7_S011",
               "label": "Head Rot Y",
@@ -2415,7 +2415,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-186",
+              "uid": "control-187",
               "kind": "slider",
               "id": "Sqr7_S012",
               "label": "Head Rot Z",
@@ -2434,7 +2434,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-187",
+              "uid": "control-188",
               "kind": "slider",
               "id": "Sqr7_S013",
               "label": "Torso Rot X",
@@ -2453,7 +2453,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-188",
+              "uid": "control-189",
               "kind": "slider",
               "id": "Sqr7_S014",
               "label": "Torso Rot Y",
@@ -2472,7 +2472,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-189",
+              "uid": "control-190",
               "kind": "slider",
               "id": "Sqr7_S015",
               "label": "Torso Rot Z",
@@ -2491,7 +2491,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-190",
+              "uid": "control-191",
               "kind": "slider",
               "id": "Sqr7_S016",
               "label": "Left Arm Rotation X",
@@ -2510,7 +2510,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-191",
+              "uid": "control-192",
               "kind": "slider",
               "id": "Sqr7_S017",
               "label": "Left Arm Rotation Y",
@@ -2529,7 +2529,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-192",
+              "uid": "control-193",
               "kind": "slider",
               "id": "Sqr7_S018",
               "label": "Left Arm Rotation Z",
@@ -2548,7 +2548,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-193",
+              "uid": "control-194",
               "kind": "slider",
               "id": "Sqr7_S019",
               "label": "Right Arm Rotation X",
@@ -2567,7 +2567,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-194",
+              "uid": "control-195",
               "kind": "slider",
               "id": "Sqr7_S020",
               "label": "Right Arm Rotation Y",
@@ -2586,7 +2586,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-195",
+              "uid": "control-196",
               "kind": "slider",
               "id": "Sqr7_S021",
               "label": "Right Arm Rotation Z",
@@ -2605,7 +2605,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-196",
+              "uid": "control-197",
               "kind": "slider",
               "id": "Sqr7_S022",
               "label": "Left Leg Rotation X",
@@ -2624,7 +2624,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-197",
+              "uid": "control-198",
               "kind": "slider",
               "id": "Sqr7_S023",
               "label": "Left Leg Rotation Y",
@@ -2643,7 +2643,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-198",
+              "uid": "control-199",
               "kind": "slider",
               "id": "Sqr7_S024",
               "label": "Left Leg Rotation Z",
@@ -2662,7 +2662,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-199",
+              "uid": "control-200",
               "kind": "slider",
               "id": "Sqr7_S025",
               "label": "Right Leg Rotation X",
@@ -2681,7 +2681,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-200",
+              "uid": "control-201",
               "kind": "slider",
               "id": "Sqr7_S026",
               "label": "Right Leg Rotation Y",
@@ -2700,7 +2700,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-201",
+              "uid": "control-202",
               "kind": "slider",
               "id": "Sqr7_S027",
               "label": "Right Leg Rotation Z",
@@ -2719,7 +2719,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-202",
+              "uid": "control-203",
               "kind": "slider",
               "id": "Sqr7_S028",
               "label": "Head Offset X",
@@ -2738,7 +2738,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-203",
+              "uid": "control-204",
               "kind": "slider",
               "id": "Sqr7_S029",
               "label": "Head Offset Y",
@@ -2757,7 +2757,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-204",
+              "uid": "control-205",
               "kind": "slider",
               "id": "Sqr7_S030",
               "label": "Head Offset Z",
@@ -2776,7 +2776,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-205",
+              "uid": "control-206",
               "kind": "slider",
               "id": "Sqr7_S031",
               "label": "Torso Offset X",
@@ -2795,7 +2795,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-206",
+              "uid": "control-207",
               "kind": "slider",
               "id": "Sqr7_S032",
               "label": "Torso Offset Y",
@@ -2814,7 +2814,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-207",
+              "uid": "control-208",
               "kind": "slider",
               "id": "Sqr7_S033",
               "label": "Torso Offset Z",
@@ -2833,7 +2833,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-208",
+              "uid": "control-209",
               "kind": "slider",
               "id": "Sqr7_S034",
               "label": "Left Arm Offset X",
@@ -2852,7 +2852,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-209",
+              "uid": "control-210",
               "kind": "slider",
               "id": "Sqr7_S035",
               "label": "Left Arm Offset Y",
@@ -2871,7 +2871,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-210",
+              "uid": "control-211",
               "kind": "slider",
               "id": "Sqr7_S036",
               "label": "Left Arm Offset Z",
@@ -2890,7 +2890,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-211",
+              "uid": "control-212",
               "kind": "slider",
               "id": "Sqr7_S037",
               "label": "Right Arm Offset X",
@@ -2909,7 +2909,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-212",
+              "uid": "control-213",
               "kind": "slider",
               "id": "Sqr7_S038",
               "label": "Right Arm Offset Y",
@@ -2928,7 +2928,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-213",
+              "uid": "control-214",
               "kind": "slider",
               "id": "Sqr7_S039",
               "label": "Right Arm Offset Z",
@@ -2947,7 +2947,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-214",
+              "uid": "control-215",
               "kind": "slider",
               "id": "Sqr7_S040",
               "label": "Left Leg Offset X",
@@ -2966,7 +2966,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-215",
+              "uid": "control-216",
               "kind": "slider",
               "id": "Sqr7_S041",
               "label": "Left Leg Offset Y",
@@ -2985,7 +2985,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-216",
+              "uid": "control-217",
               "kind": "slider",
               "id": "Sqr7_S042",
               "label": "Left Leg Offset Z",
@@ -3004,7 +3004,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-217",
+              "uid": "control-218",
               "kind": "slider",
               "id": "Sqr7_S043",
               "label": "Right Leg Offset X",
@@ -3023,7 +3023,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-218",
+              "uid": "control-219",
               "kind": "slider",
               "id": "Sqr7_S044",
               "label": "Right Leg Offset Y",
@@ -3042,7 +3042,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-219",
+              "uid": "control-220",
               "kind": "slider",
               "id": "Sqr7_S045",
               "label": "Right Leg Offset Z",
@@ -3065,13 +3065,13 @@ window.SQR7_MENU = {
         },
         {
           "kind": "group",
-          "id": "section-34",
+          "id": "section-35",
           "name": "Extras",
           "icon": "puzzle",
           "side": "left",
           "controls": [
             {
-              "uid": "control-261",
+              "uid": "control-262",
               "kind": "toggle",
               "id": "Sqr7_T061",
               "label": "Siski and Popa",
@@ -3090,7 +3090,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-262",
+              "uid": "control-263",
               "kind": "toggle",
               "id": "Sqr7_T062",
               "label": "67",
@@ -3113,7 +3113,7 @@ window.SQR7_MENU = {
         },
         {
           "kind": "tabbox",
-          "id": "section-220",
+          "id": "section-221",
           "name": "CoconutFigureEditor",
           "icon": "box",
           "side": "left",
@@ -3121,12 +3121,12 @@ window.SQR7_MENU = {
           "panes": [
             {
               "kind": "pane",
-              "id": "pane-221",
+              "id": "pane-222",
               "name": "Figures",
               "icon": "pentagon",
               "controls": [
                 {
-                  "uid": "control-223",
+                  "uid": "control-224",
                   "kind": "dropdown",
                   "id": "Sqr7_Figure_Shape",
                   "label": "Figure",
@@ -3162,7 +3162,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-224",
+                  "uid": "control-225",
                   "kind": "slider",
                   "id": "Sqr7_S046",
                   "label": "Figure size",
@@ -3181,7 +3181,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-225",
+                  "uid": "control-226",
                   "kind": "toggle",
                   "id": "Sqr7_T060",
                   "label": "Enable figure",
@@ -3200,14 +3200,14 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-226",
+                  "uid": "control-227",
                   "kind": "toggle",
                   "id": "Sqr7_Figure_Animate",
                   "label": "Animate figure",
                   "default": true
                 },
                 {
-                  "uid": "control-227",
+                  "uid": "control-228",
                   "kind": "label",
                   "id": "",
                   "label": "Figure disabled",
@@ -3225,7 +3225,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-228",
+                  "uid": "control-229",
                   "kind": "label",
                   "id": "",
                   "label": "More objects make detailed figures easier to recognize.",
@@ -3243,7 +3243,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-229",
+                  "uid": "control-230",
                   "kind": "button",
                   "id": "",
                   "label": "Reset figure settings",
@@ -3264,12 +3264,12 @@ window.SQR7_MENU = {
             },
             {
               "kind": "pane",
-              "id": "pane-222",
+              "id": "pane-223",
               "name": "Settings",
               "icon": "sliders-vertical",
               "controls": [
                 {
-                  "uid": "control-230",
+                  "uid": "control-231",
                   "kind": "label",
                   "id": "",
                   "label": "Position & orientation",
@@ -3287,7 +3287,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-231",
+                  "uid": "control-232",
                   "kind": "slider",
                   "id": "Sqr7_Figure_X",
                   "label": "Left / right",
@@ -3297,7 +3297,7 @@ window.SQR7_MENU = {
                   "default": 0
                 },
                 {
-                  "uid": "control-232",
+                  "uid": "control-233",
                   "kind": "slider",
                   "id": "Sqr7_Figure_Y",
                   "label": "Down / up",
@@ -3307,7 +3307,7 @@ window.SQR7_MENU = {
                   "default": 0
                 },
                 {
-                  "uid": "control-233",
+                  "uid": "control-234",
                   "kind": "slider",
                   "id": "Sqr7_Figure_Z",
                   "label": "Forward / back",
@@ -3317,7 +3317,7 @@ window.SQR7_MENU = {
                   "default": 0
                 },
                 {
-                  "uid": "control-234",
+                  "uid": "control-235",
                   "kind": "slider",
                   "id": "Sqr7_Figure_Pitch",
                   "label": "Tilt",
@@ -3327,7 +3327,7 @@ window.SQR7_MENU = {
                   "default": 0
                 },
                 {
-                  "uid": "control-235",
+                  "uid": "control-236",
                   "kind": "slider",
                   "id": "Sqr7_Figure_Yaw",
                   "label": "Turn",
@@ -3337,7 +3337,7 @@ window.SQR7_MENU = {
                   "default": 0
                 },
                 {
-                  "uid": "control-236",
+                  "uid": "control-237",
                   "kind": "slider",
                   "id": "Sqr7_Figure_Roll",
                   "label": "Roll",
@@ -3347,7 +3347,7 @@ window.SQR7_MENU = {
                   "default": 0
                 },
                 {
-                  "uid": "control-237",
+                  "uid": "control-238",
                   "kind": "divider",
                   "id": "",
                   "label": "Action",
@@ -3365,7 +3365,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-238",
+                  "uid": "control-239",
                   "kind": "label",
                   "id": "",
                   "label": "Shape & animation",
@@ -3383,7 +3383,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-239",
+                  "uid": "control-240",
                   "kind": "slider",
                   "id": "Sqr7_Figure_Spacing",
                   "label": "Object spacing",
@@ -3393,7 +3393,7 @@ window.SQR7_MENU = {
                   "default": 1
                 },
                 {
-                  "uid": "control-240",
+                  "uid": "control-241",
                   "kind": "slider",
                   "id": "Sqr7_Figure_Radius",
                   "label": "Radius",
@@ -3403,7 +3403,7 @@ window.SQR7_MENU = {
                   "default": 2.5
                 },
                 {
-                  "uid": "control-241",
+                  "uid": "control-242",
                   "kind": "slider",
                   "id": "Sqr7_Figure_Height",
                   "label": "Height",
@@ -3413,7 +3413,7 @@ window.SQR7_MENU = {
                   "default": 3
                 },
                 {
-                  "uid": "control-242",
+                  "uid": "control-243",
                   "kind": "slider",
                   "id": "Sqr7_Figure_RingScale",
                   "label": "Saturn ring radius",
@@ -3423,7 +3423,7 @@ window.SQR7_MENU = {
                   "default": 1.7
                 },
                 {
-                  "uid": "control-243",
+                  "uid": "control-244",
                   "kind": "slider",
                   "id": "Sqr7_Figure_RingTilt",
                   "label": "Saturn ring tilt",
@@ -3433,7 +3433,7 @@ window.SQR7_MENU = {
                   "default": 25
                 },
                 {
-                  "uid": "control-244",
+                  "uid": "control-245",
                   "kind": "slider",
                   "id": "Sqr7_Figure_PlanetScale",
                   "label": "Saturn planet size",
@@ -3443,7 +3443,7 @@ window.SQR7_MENU = {
                   "default": 0.55
                 },
                 {
-                  "uid": "control-245",
+                  "uid": "control-246",
                   "kind": "slider",
                   "id": "Sqr7_Figure_Twists",
                   "label": "Spiral turns",
@@ -3453,7 +3453,7 @@ window.SQR7_MENU = {
                   "default": 2
                 },
                 {
-                  "uid": "control-246",
+                  "uid": "control-247",
                   "kind": "slider",
                   "id": "Sqr7_Figure_ShieldDepth",
                   "label": "Shield curvature",
@@ -3463,7 +3463,7 @@ window.SQR7_MENU = {
                   "default": 1
                 },
                 {
-                  "uid": "control-247",
+                  "uid": "control-248",
                   "kind": "slider",
                   "id": "Sqr7_Figure_CrownTeeth",
                   "label": "Crown points",
@@ -3473,7 +3473,7 @@ window.SQR7_MENU = {
                   "default": 5
                 },
                 {
-                  "uid": "control-248",
+                  "uid": "control-249",
                   "kind": "slider",
                   "id": "Sqr7_Figure_CrownHeight",
                   "label": "Crown point height",
@@ -3483,7 +3483,7 @@ window.SQR7_MENU = {
                   "default": 1.2
                 },
                 {
-                  "uid": "control-249",
+                  "uid": "control-250",
                   "kind": "slider",
                   "id": "Sqr7_Figure_WingSpan",
                   "label": "Wing span",
@@ -3493,7 +3493,7 @@ window.SQR7_MENU = {
                   "default": 4
                 },
                 {
-                  "uid": "control-250",
+                  "uid": "control-251",
                   "kind": "slider",
                   "id": "Sqr7_Figure_WingLift",
                   "label": "Wing lift",
@@ -3503,7 +3503,7 @@ window.SQR7_MENU = {
                   "default": 1
                 },
                 {
-                  "uid": "control-251",
+                  "uid": "control-252",
                   "kind": "slider",
                   "id": "Sqr7_Figure_FlapSpeed",
                   "label": "Flaps per second",
@@ -3513,7 +3513,7 @@ window.SQR7_MENU = {
                   "default": 1.2
                 },
                 {
-                  "uid": "control-252",
+                  "uid": "control-253",
                   "kind": "slider",
                   "id": "Sqr7_Figure_FlapAngle",
                   "label": "Flap amplitude",
@@ -3523,7 +3523,7 @@ window.SQR7_MENU = {
                   "default": 35
                 },
                 {
-                  "uid": "control-253",
+                  "uid": "control-254",
                   "kind": "slider",
                   "id": "Sqr7_Figure_RotationSpeed",
                   "label": "Rotation speed (deg/s)",
@@ -3533,7 +3533,7 @@ window.SQR7_MENU = {
                   "default": 45
                 },
                 {
-                  "uid": "control-254",
+                  "uid": "control-255",
                   "kind": "dropdown",
                   "id": "Sqr7_Figure_Axis",
                   "label": "Rotation axis",
@@ -3556,21 +3556,21 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-255",
+                  "uid": "control-256",
                   "kind": "toggle",
                   "id": "Sqr7_Figure_Reverse",
                   "label": "Reverse rotation",
                   "default": false
                 },
                 {
-                  "uid": "control-256",
+                  "uid": "control-257",
                   "kind": "toggle",
                   "id": "Sqr7_Figure_Bob",
                   "label": "Floating motion",
                   "default": false
                 },
                 {
-                  "uid": "control-257",
+                  "uid": "control-258",
                   "kind": "slider",
                   "id": "Sqr7_Figure_BobAmount",
                   "label": "Float amplitude",
@@ -3580,7 +3580,7 @@ window.SQR7_MENU = {
                   "default": 0.3
                 },
                 {
-                  "uid": "control-258",
+                  "uid": "control-259",
                   "kind": "slider",
                   "id": "Sqr7_Figure_BobSpeed",
                   "label": "Float speed",
@@ -3590,7 +3590,7 @@ window.SQR7_MENU = {
                   "default": 1
                 },
                 {
-                  "uid": "control-259",
+                  "uid": "control-260",
                   "kind": "divider",
                   "id": "",
                   "label": "Action",
@@ -3608,7 +3608,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-260",
+                  "uid": "control-261",
                   "kind": "slider",
                   "id": "Sqr7_Figure_Transparency",
                   "label": "Transparency",
@@ -3632,7 +3632,7 @@ window.SQR7_MENU = {
       "sections": [
         {
           "kind": "tabbox",
-          "id": "section-35",
+          "id": "section-36",
           "name": "AuraCategories",
           "icon": "box",
           "side": "left",
@@ -3640,12 +3640,12 @@ window.SQR7_MENU = {
           "panes": [
             {
               "kind": "pane",
-              "id": "pane-36",
+              "id": "pane-37",
               "name": "Players",
               "icon": "users-round",
               "controls": [
                 {
-                  "uid": "control-263",
+                  "uid": "control-264",
                   "kind": "dropdown",
                   "id": "Sqr7_D013",
                   "label": "Grab Aura Mode",
@@ -3667,7 +3667,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-264",
+                  "uid": "control-265",
                   "kind": "toggle",
                   "id": "Sqr7_T063",
                   "label": "Grab Aura",
@@ -3686,7 +3686,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-265",
+                  "uid": "control-266",
                   "kind": "divider",
                   "id": "",
                   "label": "Action",
@@ -3704,7 +3704,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-266",
+                  "uid": "control-267",
                   "kind": "toggle",
                   "id": "Sqr7_T064",
                   "label": "Banana Aura",
@@ -3723,7 +3723,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-267",
+                  "uid": "control-268",
                   "kind": "divider",
                   "id": "",
                   "label": "Action",
@@ -3741,7 +3741,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-268",
+                  "uid": "control-269",
                   "kind": "toggle",
                   "id": "Sqr7_T065",
                   "label": "Extinguish Aura",
@@ -3763,12 +3763,12 @@ window.SQR7_MENU = {
             },
             {
               "kind": "pane",
-              "id": "pane-37",
+              "id": "pane-38",
               "name": "Items",
               "icon": "component",
               "controls": [
                 {
-                  "uid": "control-269",
+                  "uid": "control-270",
                   "kind": "dropdown",
                   "id": "Sqr7_D014",
                   "label": "Toys Aura Mode",
@@ -3790,7 +3790,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-270",
+                  "uid": "control-271",
                   "kind": "toggle",
                   "id": "Sqr7_T066",
                   "label": "Toys Aura",
@@ -3812,12 +3812,12 @@ window.SQR7_MENU = {
             },
             {
               "kind": "pane",
-              "id": "pane-38",
+              "id": "pane-39",
               "name": "Blobman",
               "icon": "cpu",
               "controls": [
                 {
-                  "uid": "control-271",
+                  "uid": "control-272",
                   "kind": "dropdown",
                   "id": "Sqr7_D015",
                   "label": "Blobman Aura Mode",
@@ -3839,7 +3839,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-272",
+                  "uid": "control-273",
                   "kind": "toggle",
                   "id": "Sqr7_T067",
                   "label": "Blobman Aura",
@@ -3863,7 +3863,7 @@ window.SQR7_MENU = {
         },
         {
           "kind": "tabbox",
-          "id": "section-39",
+          "id": "section-40",
           "name": "AuraOptions",
           "icon": "box",
           "side": "right",
@@ -3871,12 +3871,12 @@ window.SQR7_MENU = {
           "panes": [
             {
               "kind": "pane",
-              "id": "pane-40",
+              "id": "pane-41",
               "name": "Parameters",
               "icon": "list-todo",
               "controls": [
                 {
-                  "uid": "control-273",
+                  "uid": "control-274",
                   "kind": "slider",
                   "id": "Sqr7_S047",
                   "label": "Aura Radius",
@@ -3895,7 +3895,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-274",
+                  "uid": "control-275",
                   "kind": "divider",
                   "id": "",
                   "label": "Action",
@@ -3913,7 +3913,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-275",
+                  "uid": "control-276",
                   "kind": "slider",
                   "id": "Sqr7_S048",
                   "label": "Fling Mode Power",
@@ -3932,7 +3932,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-276",
+                  "uid": "control-277",
                   "kind": "divider",
                   "id": "",
                   "label": "Action",
@@ -3953,12 +3953,12 @@ window.SQR7_MENU = {
             },
             {
               "kind": "pane",
-              "id": "pane-41",
+              "id": "pane-42",
               "name": "Seasonal",
               "icon": "snowflake",
               "controls": [
                 {
-                  "uid": "control-277",
+                  "uid": "control-278",
                   "kind": "toggle",
                   "id": "Sqr7_T068",
                   "label": "Hide Christmas House",
@@ -3977,7 +3977,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-278",
+                  "uid": "control-279",
                   "kind": "dropdown",
                   "id": "Sqr7_D016",
                   "label": "Select Target",
@@ -4000,7 +4000,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-279",
+                  "uid": "control-280",
                   "kind": "toggle",
                   "id": "Sqr7_T069",
                   "label": "Sync Christmas House",
@@ -4019,7 +4019,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-280",
+                  "uid": "control-281",
                   "kind": "slider",
                   "id": "Sqr7_S049",
                   "label": "Speed",
@@ -4038,7 +4038,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-281",
+                  "uid": "control-282",
                   "kind": "slider",
                   "id": "Sqr7_S050",
                   "label": "Radius",
@@ -4057,7 +4057,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-282",
+                  "uid": "control-283",
                   "kind": "slider",
                   "id": "Sqr7_S051",
                   "label": "Distance",
@@ -4076,7 +4076,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-283",
+                  "uid": "control-284",
                   "kind": "slider",
                   "id": "Sqr7_S052",
                   "label": "Height",
@@ -4109,7 +4109,7 @@ window.SQR7_MENU = {
       "sections": [
         {
           "kind": "tabbox",
-          "id": "section-42",
+          "id": "section-43",
           "name": "VisualCategories",
           "icon": "box",
           "side": "left",
@@ -4117,12 +4117,12 @@ window.SQR7_MENU = {
           "panes": [
             {
               "kind": "pane",
-              "id": "pane-43",
+              "id": "pane-44",
               "name": "Players",
               "icon": "scan-face",
               "controls": [
                 {
-                  "uid": "control-284",
+                  "uid": "control-285",
                   "kind": "toggle",
                   "id": "Sqr7_T070",
                   "label": "PCLD View",
@@ -4141,7 +4141,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-285",
+                  "uid": "control-286",
                   "kind": "color",
                   "id": "Sqr7_C003",
                   "label": "Sqr7_C003",
@@ -4157,10 +4157,10 @@ window.SQR7_MENU = {
                   "numeric": false,
                   "visible": true,
                   "defaultMode": "Toggle",
-                  "attachTo": "control-284"
+                  "attachTo": "control-285"
                 },
                 {
-                  "uid": "control-286",
+                  "uid": "control-287",
                   "kind": "toggle",
                   "id": "Sqr7_T071",
                   "label": "SelectionBox",
@@ -4179,7 +4179,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-287",
+                  "uid": "control-288",
                   "kind": "color",
                   "id": "Sqr7_C004",
                   "label": "Sqr7_C004",
@@ -4196,10 +4196,10 @@ window.SQR7_MENU = {
                   "numeric": false,
                   "visible": true,
                   "defaultMode": "Toggle",
-                  "attachTo": "control-286"
+                  "attachTo": "control-287"
                 },
                 {
-                  "uid": "control-288",
+                  "uid": "control-289",
                   "kind": "slider",
                   "id": "Sqr7_S053",
                   "label": "Transparency",
@@ -4218,7 +4218,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-289",
+                  "uid": "control-290",
                   "kind": "toggle",
                   "id": "Sqr7_T072",
                   "label": "ESP Highlight",
@@ -4237,7 +4237,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-290",
+                  "uid": "control-291",
                   "kind": "color",
                   "id": "Sqr7_C005",
                   "label": "Outline Color",
@@ -4254,10 +4254,10 @@ window.SQR7_MENU = {
                   "numeric": false,
                   "visible": true,
                   "defaultMode": "Toggle",
-                  "attachTo": "control-289"
+                  "attachTo": "control-290"
                 },
                 {
-                  "uid": "control-291",
+                  "uid": "control-292",
                   "kind": "toggle",
                   "id": "Sqr7_T073",
                   "label": "Sticky ESP",
@@ -4276,7 +4276,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-292",
+                  "uid": "control-293",
                   "kind": "color",
                   "id": "Sqr7_C006",
                   "label": "Fill Color",
@@ -4293,10 +4293,10 @@ window.SQR7_MENU = {
                   "numeric": false,
                   "visible": true,
                   "defaultMode": "Toggle",
-                  "attachTo": "control-291"
+                  "attachTo": "control-292"
                 },
                 {
-                  "uid": "control-293",
+                  "uid": "control-294",
                   "kind": "color",
                   "id": "Sqr7_C007",
                   "label": "Outline Color",
@@ -4313,18 +4313,18 @@ window.SQR7_MENU = {
                   "numeric": false,
                   "visible": true,
                   "defaultMode": "Toggle",
-                  "attachTo": "control-291"
+                  "attachTo": "control-292"
                 }
               ]
             },
             {
               "kind": "pane",
-              "id": "pane-44",
+              "id": "pane-45",
               "name": "World",
               "icon": "globe",
               "controls": [
                 {
-                  "uid": "control-294",
+                  "uid": "control-295",
                   "kind": "toggle",
                   "id": "Sqr7_T074",
                   "label": "Load Shader",
@@ -4343,7 +4343,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-295",
+                  "uid": "control-296",
                   "kind": "divider",
                   "id": "",
                   "label": "Action",
@@ -4361,7 +4361,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-296",
+                  "uid": "control-297",
                   "kind": "dropdown",
                   "id": "Sqr7_D017",
                   "label": "Select Shader",
@@ -4388,7 +4388,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-297",
+                  "uid": "control-298",
                   "kind": "slider",
                   "id": "Sqr7_S054",
                   "label": "Shader Level",
@@ -4407,7 +4407,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-298",
+                  "uid": "control-299",
                   "kind": "divider",
                   "id": "",
                   "label": "Action",
@@ -4425,7 +4425,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-299",
+                  "uid": "control-300",
                   "kind": "toggle",
                   "id": "Sqr7_T075",
                   "label": "Time Of Day",
@@ -4443,7 +4443,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-300",
+                  "uid": "control-301",
                   "kind": "slider",
                   "id": "Sqr7_S055",
                   "label": "Time Of Day (HH:MM)",
@@ -4464,12 +4464,12 @@ window.SQR7_MENU = {
             },
             {
               "kind": "pane",
-              "id": "pane-45",
+              "id": "pane-46",
               "name": "Water",
               "icon": "droplet",
               "controls": [
                 {
-                  "uid": "control-301",
+                  "uid": "control-302",
                   "kind": "button",
                   "id": "",
                   "label": "Apply ocean",
@@ -4487,7 +4487,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-302",
+                  "uid": "control-303",
                   "kind": "slider",
                   "id": "Sqr7_S056",
                   "label": "Ocean Transparency",
@@ -4511,7 +4511,7 @@ window.SQR7_MENU = {
         },
         {
           "kind": "tabbox",
-          "id": "section-46",
+          "id": "section-47",
           "name": "CameraCategories",
           "icon": "box",
           "side": "right",
@@ -4519,12 +4519,12 @@ window.SQR7_MENU = {
           "panes": [
             {
               "kind": "pane",
-              "id": "pane-47",
+              "id": "pane-48",
               "name": "Camera",
               "icon": "aperture",
               "controls": [
                 {
-                  "uid": "control-303",
+                  "uid": "control-304",
                   "kind": "toggle",
                   "id": "Sqr7_T076",
                   "label": "Toggle ShiftLock",
@@ -4543,7 +4543,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-304",
+                  "uid": "control-305",
                   "kind": "toggle",
                   "id": "Sqr7_T077",
                   "label": "Unlock Third Person",
@@ -4562,7 +4562,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-305",
+                  "uid": "control-306",
                   "kind": "keybind",
                   "id": "Sqr7_K014",
                   "label": "Sqr7_K014",
@@ -4579,10 +4579,10 @@ window.SQR7_MENU = {
                   "numeric": false,
                   "visible": true,
                   "defaultMode": "Toggle",
-                  "attachTo": "control-304"
+                  "attachTo": "control-305"
                 },
                 {
-                  "uid": "control-308",
+                  "uid": "control-309",
                   "kind": "slider",
                   "id": "Sqr7_S057",
                   "label": "FOV",
@@ -4604,12 +4604,12 @@ window.SQR7_MENU = {
             },
             {
               "kind": "pane",
-              "id": "pane-48",
+              "id": "pane-49",
               "name": "Body",
               "icon": "scan-line",
               "controls": [
                 {
-                  "uid": "control-306",
+                  "uid": "control-307",
                   "kind": "toggle",
                   "id": "Sqr7_T078",
                   "label": "Disable Ragdoll Blur",
@@ -4628,7 +4628,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-307",
+                  "uid": "control-308",
                   "kind": "toggle",
                   "id": "Sqr7_T079",
                   "label": "First Person Body Parts",
@@ -4652,7 +4652,7 @@ window.SQR7_MENU = {
         },
         {
           "kind": "tabbox",
-          "id": "section-49",
+          "id": "section-50",
           "name": "KickFeedback",
           "icon": "box",
           "side": "right",
@@ -4660,12 +4660,12 @@ window.SQR7_MENU = {
           "panes": [
             {
               "kind": "pane",
-              "id": "pane-50",
+              "id": "pane-51",
               "name": "Notifications",
               "icon": "bell-ring",
               "controls": [
                 {
-                  "uid": "control-309",
+                  "uid": "control-310",
                   "kind": "dropdown",
                   "id": "Sqr7_D018",
                   "label": "Notify Sound",
@@ -4688,7 +4688,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-310",
+                  "uid": "control-311",
                   "kind": "slider",
                   "id": "Sqr7_S058",
                   "label": "Notify Time",
@@ -4707,7 +4707,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-311",
+                  "uid": "control-312",
                   "kind": "toggle",
                   "id": "Sqr7_T080",
                   "label": "Kick Notify",
@@ -4729,12 +4729,12 @@ window.SQR7_MENU = {
             },
             {
               "kind": "pane",
-              "id": "pane-51",
+              "id": "pane-52",
               "name": "Appearance",
               "icon": "paintbrush",
               "controls": [
                 {
-                  "uid": "control-312",
+                  "uid": "control-313",
                   "kind": "toggle",
                   "id": "Sqr7_T081",
                   "label": "Blackhole Highlight",
@@ -4753,7 +4753,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-313",
+                  "uid": "control-314",
                   "kind": "color",
                   "id": "Sqr7_C008",
                   "label": "Sqr7_C008",
@@ -4770,10 +4770,10 @@ window.SQR7_MENU = {
                   "numeric": false,
                   "visible": true,
                   "defaultMode": "Toggle",
-                  "attachTo": "control-312"
+                  "attachTo": "control-313"
                 },
                 {
-                  "uid": "control-314",
+                  "uid": "control-315",
                   "kind": "toggle",
                   "id": "Sqr7_T082",
                   "label": "Blackhole Name",
@@ -4792,7 +4792,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-315",
+                  "uid": "control-316",
                   "kind": "color",
                   "id": "Sqr7_C009",
                   "label": "Sqr7_C009",
@@ -4809,10 +4809,10 @@ window.SQR7_MENU = {
                   "numeric": false,
                   "visible": true,
                   "defaultMode": "Toggle",
-                  "attachTo": "control-314"
+                  "attachTo": "control-315"
                 },
                 {
-                  "uid": "control-316",
+                  "uid": "control-317",
                   "kind": "toggle",
                   "id": "Sqr7_T083",
                   "label": "Blackhole Trace",
@@ -4831,7 +4831,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-317",
+                  "uid": "control-318",
                   "kind": "color",
                   "id": "Sqr7_C010",
                   "label": "Sqr7_C010",
@@ -4848,10 +4848,10 @@ window.SQR7_MENU = {
                   "numeric": false,
                   "visible": true,
                   "defaultMode": "Toggle",
-                  "attachTo": "control-316"
+                  "attachTo": "control-317"
                 },
                 {
-                  "uid": "control-318",
+                  "uid": "control-319",
                   "kind": "label",
                   "id": "",
                   "label": "Hole Color And Transparency",
@@ -4869,7 +4869,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-319",
+                  "uid": "control-320",
                   "kind": "color",
                   "id": "Sqr7_C011",
                   "label": "Sqr7_C011",
@@ -4885,7 +4885,7 @@ window.SQR7_MENU = {
                   "numeric": false,
                   "visible": true,
                   "defaultMode": "Toggle",
-                  "attachTo": "control-318"
+                  "attachTo": "control-319"
                 }
               ]
             }
@@ -4902,18 +4902,27 @@ window.SQR7_MENU = {
       "sections": [
         {
           "kind": "group",
-          "id": "section-52",
+          "id": "section-53",
           "name": "Locations",
           "icon": "map",
           "side": "left",
           "controls": [
             {
-              "uid": "control-320",
-              "kind": "label",
-              "id": "",
-              "label": "Spawn",
+              "uid": "control-321",
+              "kind": "dropdown",
+              "id": "Sqr7_TeleportDestination",
+              "label": "Teleport destination",
               "tooltip": "",
-              "values": [],
+              "default": "Spawn",
+              "values": [
+                "Spawn",
+                "Plot 1",
+                "Plot 2",
+                "Plot 3",
+                "Plot 4",
+                "Plot 5",
+                "Void Platform"
+              ],
               "dynamicPlayers": false,
               "multi": false,
               "min": 0,
@@ -4926,30 +4935,10 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-321",
-              "kind": "keybind",
-              "id": "Sqr7_K015",
-              "label": "Sqr7_K015",
-              "tooltip": "",
-              "default": "One",
-              "values": [],
-              "dynamicPlayers": false,
-              "multi": false,
-              "min": 0,
-              "max": 100,
-              "rounding": 0,
-              "suffix": "",
-              "placeholder": "",
-              "numeric": false,
-              "visible": true,
-              "defaultMode": "Toggle",
-              "attachTo": "control-320"
-            },
-            {
               "uid": "control-322",
               "kind": "label",
               "id": "",
-              "label": "Plot 1",
+              "label": "Teleport to destination",
               "tooltip": "",
               "values": [],
               "dynamicPlayers": false,
@@ -4966,10 +4955,10 @@ window.SQR7_MENU = {
             {
               "uid": "control-323",
               "kind": "keybind",
-              "id": "Sqr7_K016",
-              "label": "Sqr7_K016",
+              "id": "Sqr7_K015",
+              "label": "Teleport to destination",
               "tooltip": "",
-              "default": "Two",
+              "default": "One",
               "values": [],
               "dynamicPlayers": false,
               "multi": false,
@@ -4980,14 +4969,14 @@ window.SQR7_MENU = {
               "placeholder": "",
               "numeric": false,
               "visible": true,
-              "defaultMode": "Toggle",
+              "defaultMode": "Press",
               "attachTo": "control-322"
             },
             {
               "uid": "control-324",
               "kind": "label",
               "id": "",
-              "label": "Plot 2",
+              "label": "Teleport",
               "tooltip": "",
               "values": [],
               "dynamicPlayers": false,
@@ -5004,196 +4993,6 @@ window.SQR7_MENU = {
             {
               "uid": "control-325",
               "kind": "keybind",
-              "id": "Sqr7_K017",
-              "label": "Sqr7_K017",
-              "tooltip": "",
-              "default": "Three",
-              "values": [],
-              "dynamicPlayers": false,
-              "multi": false,
-              "min": 0,
-              "max": 100,
-              "rounding": 0,
-              "suffix": "",
-              "placeholder": "",
-              "numeric": false,
-              "visible": true,
-              "defaultMode": "Toggle",
-              "attachTo": "control-324"
-            },
-            {
-              "uid": "control-326",
-              "kind": "label",
-              "id": "",
-              "label": "Plot 3",
-              "tooltip": "",
-              "values": [],
-              "dynamicPlayers": false,
-              "multi": false,
-              "min": 0,
-              "max": 100,
-              "rounding": 0,
-              "suffix": "",
-              "placeholder": "",
-              "numeric": false,
-              "visible": true,
-              "defaultMode": "Toggle"
-            },
-            {
-              "uid": "control-327",
-              "kind": "keybind",
-              "id": "Sqr7_K018",
-              "label": "Sqr7_K018",
-              "tooltip": "",
-              "default": "Four",
-              "values": [],
-              "dynamicPlayers": false,
-              "multi": false,
-              "min": 0,
-              "max": 100,
-              "rounding": 0,
-              "suffix": "",
-              "placeholder": "",
-              "numeric": false,
-              "visible": true,
-              "defaultMode": "Toggle",
-              "attachTo": "control-326"
-            },
-            {
-              "uid": "control-328",
-              "kind": "label",
-              "id": "",
-              "label": "Plot 4",
-              "tooltip": "",
-              "values": [],
-              "dynamicPlayers": false,
-              "multi": false,
-              "min": 0,
-              "max": 100,
-              "rounding": 0,
-              "suffix": "",
-              "placeholder": "",
-              "numeric": false,
-              "visible": true,
-              "defaultMode": "Toggle"
-            },
-            {
-              "uid": "control-329",
-              "kind": "keybind",
-              "id": "Sqr7_K019",
-              "label": "Sqr7_K019",
-              "tooltip": "",
-              "default": "Five",
-              "values": [],
-              "dynamicPlayers": false,
-              "multi": false,
-              "min": 0,
-              "max": 100,
-              "rounding": 0,
-              "suffix": "",
-              "placeholder": "",
-              "numeric": false,
-              "visible": true,
-              "defaultMode": "Toggle",
-              "attachTo": "control-328"
-            },
-            {
-              "uid": "control-330",
-              "kind": "label",
-              "id": "",
-              "label": "Plot 5",
-              "tooltip": "",
-              "values": [],
-              "dynamicPlayers": false,
-              "multi": false,
-              "min": 0,
-              "max": 100,
-              "rounding": 0,
-              "suffix": "",
-              "placeholder": "",
-              "numeric": false,
-              "visible": true,
-              "defaultMode": "Toggle"
-            },
-            {
-              "uid": "control-331",
-              "kind": "keybind",
-              "id": "Sqr7_K020",
-              "label": "Sqr7_K020",
-              "tooltip": "",
-              "default": "Six",
-              "values": [],
-              "dynamicPlayers": false,
-              "multi": false,
-              "min": 0,
-              "max": 100,
-              "rounding": 0,
-              "suffix": "",
-              "placeholder": "",
-              "numeric": false,
-              "visible": true,
-              "defaultMode": "Toggle",
-              "attachTo": "control-330"
-            },
-            {
-              "uid": "control-332",
-              "kind": "label",
-              "id": "",
-              "label": "Void Platform",
-              "tooltip": "",
-              "values": [],
-              "dynamicPlayers": false,
-              "multi": false,
-              "min": 0,
-              "max": 100,
-              "rounding": 0,
-              "suffix": "",
-              "placeholder": "",
-              "numeric": false,
-              "visible": true,
-              "defaultMode": "Toggle"
-            },
-            {
-              "uid": "control-333",
-              "kind": "keybind",
-              "id": "Sqr7_K021",
-              "label": "Sqr7_K021",
-              "tooltip": "",
-              "default": "Zero",
-              "values": [],
-              "dynamicPlayers": false,
-              "multi": false,
-              "min": 0,
-              "max": 100,
-              "rounding": 0,
-              "suffix": "",
-              "placeholder": "",
-              "numeric": false,
-              "visible": true,
-              "defaultMode": "Toggle",
-              "attachTo": "control-332"
-            },
-            {
-              "uid": "control-334",
-              "kind": "label",
-              "id": "",
-              "label": "Teleport",
-              "tooltip": "",
-              "values": [],
-              "dynamicPlayers": false,
-              "multi": false,
-              "min": 0,
-              "max": 100,
-              "rounding": 0,
-              "suffix": "",
-              "placeholder": "",
-              "numeric": false,
-              "visible": true,
-              "defaultMode": "Toggle"
-            },
-            {
-              "uid": "control-335",
-              "kind": "keybind",
               "id": "Sqr7_K022",
               "label": "Teleport",
               "tooltip": "",
@@ -5208,20 +5007,20 @@ window.SQR7_MENU = {
               "numeric": false,
               "visible": true,
               "defaultMode": "Press",
-              "attachTo": "control-334"
+              "attachTo": "control-324"
             }
           ],
           "panes": []
         },
         {
           "kind": "group",
-          "id": "section-53",
+          "id": "section-54",
           "name": "Action binds",
           "icon": "square-terminal",
           "side": "right",
           "controls": [
             {
-              "uid": "control-336",
+              "uid": "control-326",
               "kind": "label",
               "id": "",
               "label": "Toggle UI",
@@ -5239,7 +5038,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-337",
+              "uid": "control-327",
               "kind": "keybind",
               "id": "Sqr7_K023",
               "label": "Sqr7_K023",
@@ -5256,10 +5055,10 @@ window.SQR7_MENU = {
               "numeric": false,
               "visible": true,
               "defaultMode": "Toggle",
-              "attachTo": "control-336"
+              "attachTo": "control-326"
             },
             {
-              "uid": "control-338",
+              "uid": "control-328",
               "kind": "label",
               "id": "",
               "label": "Jerk Off",
@@ -5277,7 +5076,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-339",
+              "uid": "control-329",
               "kind": "keybind",
               "id": "Sqr7_K024",
               "label": "Sqr7_K024",
@@ -5294,10 +5093,10 @@ window.SQR7_MENU = {
               "numeric": false,
               "visible": true,
               "defaultMode": "Toggle",
-              "attachTo": "control-338"
+              "attachTo": "control-328"
             },
             {
-              "uid": "control-340",
+              "uid": "control-330",
               "kind": "label",
               "id": "",
               "label": "Spawn And Sit Blob",
@@ -5315,7 +5114,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-341",
+              "uid": "control-331",
               "kind": "keybind",
               "id": "Sqr7_K025",
               "label": "Sqr7_K025",
@@ -5332,10 +5131,10 @@ window.SQR7_MENU = {
               "numeric": false,
               "visible": true,
               "defaultMode": "Toggle",
-              "attachTo": "control-340"
+              "attachTo": "control-330"
             },
             {
-              "uid": "control-342",
+              "uid": "control-332",
               "kind": "label",
               "id": "",
               "label": "Launch Rocket",
@@ -5353,7 +5152,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-343",
+              "uid": "control-333",
               "kind": "keybind",
               "id": "Sqr7_K026",
               "label": "Sqr7_K026",
@@ -5370,10 +5169,10 @@ window.SQR7_MENU = {
               "numeric": false,
               "visible": true,
               "defaultMode": "Toggle",
-              "attachTo": "control-342"
+              "attachTo": "control-332"
             },
             {
-              "uid": "control-344",
+              "uid": "control-334",
               "kind": "label",
               "id": "",
               "label": "Zoom",
@@ -5391,7 +5190,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-345",
+              "uid": "control-335",
               "kind": "keybind",
               "id": "Sqr7_K027",
               "label": "Sqr7_K027",
@@ -5408,96 +5207,42 @@ window.SQR7_MENU = {
               "numeric": false,
               "visible": true,
               "defaultMode": "Toggle",
-              "attachTo": "control-344"
-            },
-            {
-              "uid": "control-346",
-              "kind": "label",
-              "id": "",
-              "label": "Struggle",
-              "tooltip": "",
-              "values": [],
-              "dynamicPlayers": false,
-              "multi": false,
-              "min": 0,
-              "max": 100,
-              "rounding": 0,
-              "suffix": "",
-              "placeholder": "",
-              "numeric": false,
-              "visible": true,
-              "defaultMode": "Toggle"
-            },
-            {
-              "uid": "control-347",
-              "kind": "keybind",
-              "id": "Sqr7_K028",
-              "label": "Sqr7_K028",
-              "tooltip": "",
-              "default": "None",
-              "values": [],
-              "dynamicPlayers": false,
-              "multi": false,
-              "min": 0,
-              "max": 100,
-              "rounding": 0,
-              "suffix": "",
-              "placeholder": "",
-              "numeric": false,
-              "visible": true,
-              "defaultMode": "Toggle",
-              "attachTo": "control-346"
-            },
-            {
-              "uid": "control-348",
-              "kind": "label",
-              "id": "",
-              "label": "Bring",
-              "tooltip": "",
-              "values": [],
-              "dynamicPlayers": false,
-              "multi": false,
-              "min": 0,
-              "max": 100,
-              "rounding": 0,
-              "suffix": "",
-              "placeholder": "",
-              "numeric": false,
-              "visible": true,
-              "defaultMode": "Toggle"
-            },
-            {
-              "uid": "control-349",
-              "kind": "keybind",
-              "id": "Sqr7_K029",
-              "label": "Sqr7_K029",
-              "tooltip": "",
-              "default": "None",
-              "values": [],
-              "dynamicPlayers": false,
-              "multi": false,
-              "min": 0,
-              "max": 100,
-              "rounding": 0,
-              "suffix": "",
-              "placeholder": "",
-              "numeric": false,
-              "visible": true,
-              "defaultMode": "Toggle",
-              "attachTo": "control-348"
+              "attachTo": "control-334"
             }
           ],
           "panes": []
         },
         {
           "kind": "group",
-          "id": "section-54",
+          "id": "section-55",
           "name": "Body binds",
           "icon": "bone",
           "side": "right",
           "controls": [
             {
-              "uid": "control-350",
+              "uid": "control-336",
+              "kind": "dropdown",
+              "id": "Sqr7_LimbsScope",
+              "label": "Player scope",
+              "tooltip": "",
+              "default": "Grabbed",
+              "values": [
+                "Grabbed",
+                "All Players"
+              ],
+              "dynamicPlayers": false,
+              "multi": false,
+              "min": 0,
+              "max": 100,
+              "rounding": 0,
+              "suffix": "",
+              "placeholder": "",
+              "numeric": false,
+              "visible": true,
+              "defaultMode": "Toggle"
+            },
+            {
+              "uid": "control-337",
               "kind": "dropdown",
               "id": "Sqr7_D019",
               "label": "Which Limbs Need To Delete",
@@ -5520,10 +5265,10 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-351",
+              "uid": "control-338",
               "kind": "label",
               "id": "",
-              "label": "Delete Libms",
+              "label": "Delete Limbs",
               "tooltip": "",
               "values": [],
               "dynamicPlayers": false,
@@ -5538,10 +5283,10 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-352",
+              "uid": "control-339",
               "kind": "keybind",
               "id": "Sqr7_K030",
-              "label": "Sqr7_K030",
+              "label": "Delete Limbs",
               "tooltip": "",
               "default": "None",
               "values": [],
@@ -5555,7 +5300,7 @@ window.SQR7_MENU = {
               "numeric": false,
               "visible": true,
               "defaultMode": "Toggle",
-              "attachTo": "control-351"
+              "attachTo": "control-338"
             }
           ],
           "panes": []
@@ -5565,189 +5310,57 @@ window.SQR7_MENU = {
     {
       "kind": "page",
       "id": "tab-10",
-      "name": "Server",
-      "description": "Server Interaction & Lag Options",
-      "icon": "network",
+      "name": "Server tools",
+      "description": "Map, objects & session controls",
+      "icon": "layout-dashboard",
       "sections": [
         {
-          "kind": "group",
-          "id": "section-55",
-          "name": "Slots",
-          "icon": "ticket",
-          "side": "left",
-          "controls": [
-            {
-              "uid": "control-353",
-              "kind": "label",
-              "id": "",
-              "label": "Time Left: 15:00",
-              "tooltip": "",
-              "values": [],
-              "dynamicPlayers": false,
-              "multi": false,
-              "min": 0,
-              "max": 100,
-              "rounding": 0,
-              "suffix": "",
-              "placeholder": "",
-              "numeric": false,
-              "visible": true,
-              "defaultMode": "Toggle"
-            },
-            {
-              "uid": "control-354",
-              "kind": "toggle",
-              "id": "Sqr7_T084",
-              "label": "Auto Spin Slots",
-              "tooltip": "",
-              "default": false,
-              "values": [],
-              "dynamicPlayers": false,
-              "multi": false,
-              "min": 0,
-              "max": 100,
-              "rounding": 0,
-              "suffix": "",
-              "placeholder": "",
-              "numeric": false,
-              "visible": true,
-              "defaultMode": "Toggle"
-            }
-          ],
-          "panes": []
-        },
-        {
-          "kind": "group",
-          "id": "section-56",
-          "name": "Plots",
-          "icon": "landmark",
-          "side": "left",
-          "controls": [
-            {
-              "uid": "control-355",
-              "kind": "label",
-              "id": "",
-              "label": "Barrier Status: Working 🔴",
-              "tooltip": "",
-              "values": [],
-              "dynamicPlayers": false,
-              "multi": false,
-              "min": 0,
-              "max": 100,
-              "rounding": 0,
-              "suffix": "",
-              "placeholder": "",
-              "numeric": false,
-              "visible": true,
-              "defaultMode": "Toggle"
-            },
-            {
-              "uid": "control-356",
-              "kind": "toggle",
-              "id": "Sqr7_T085",
-              "label": "Break Barrier",
-              "tooltip": "",
-              "default": false,
-              "values": [],
-              "dynamicPlayers": false,
-              "multi": false,
-              "min": 0,
-              "max": 100,
-              "rounding": 0,
-              "suffix": "",
-              "placeholder": "",
-              "numeric": false,
-              "visible": true,
-              "defaultMode": "Toggle"
-            },
-            {
-              "uid": "control-357",
-              "kind": "divider",
-              "id": "",
-              "label": "Action",
-              "tooltip": "",
-              "values": [],
-              "dynamicPlayers": false,
-              "multi": false,
-              "min": 0,
-              "max": 100,
-              "rounding": 0,
-              "suffix": "",
-              "placeholder": "",
-              "numeric": false,
-              "visible": true,
-              "defaultMode": "Toggle"
-            },
-            {
-              "uid": "control-358",
-              "kind": "dropdown",
-              "id": "Sqr7_D020",
-              "label": "Select Plots",
-              "tooltip": "",
-              "default": null,
-              "values": [
-                "Plot1",
-                "Plot2",
-                "Plot3",
-                "Plot4",
-                "Plot5"
-              ],
-              "dynamicPlayers": false,
-              "multi": true,
-              "min": 0,
-              "max": 100,
-              "rounding": 0,
-              "suffix": "",
-              "placeholder": "",
-              "numeric": false,
-              "visible": true,
-              "defaultMode": "Toggle"
-            },
-            {
-              "uid": "control-359",
-              "kind": "toggle",
-              "id": "Sqr7_T086",
-              "label": "Break Area",
-              "tooltip": "",
-              "default": false,
-              "values": [],
-              "dynamicPlayers": false,
-              "multi": false,
-              "min": 0,
-              "max": 100,
-              "rounding": 0,
-              "suffix": "",
-              "placeholder": "",
-              "numeric": false,
-              "visible": true,
-              "defaultMode": "Toggle"
-            }
-          ],
-          "panes": []
-        },
-        {
           "kind": "tabbox",
-          "id": "section-57",
-          "name": "Interaction",
+          "id": "section-56",
+          "name": "WorldObjectWorkbench",
           "icon": "box",
           "side": "left",
           "controls": [],
           "panes": [
             {
               "kind": "pane",
-              "id": "pane-58",
-              "name": "Standard",
-              "icon": "workflow",
+              "id": "pane-57",
+              "name": "World objects",
+              "icon": "box",
               "controls": [
                 {
-                  "uid": "control-360",
-                  "kind": "dropdown",
-                  "id": "Sqr7_D021",
-                  "label": "Methods",
+                  "uid": "control-383",
+                  "kind": "button",
+                  "id": "",
+                  "label": "Tsunami",
                   "tooltip": "",
-                  "default": "Bring",
+                  "values": [],
+                  "dynamicPlayers": false,
+                  "multi": false,
+                  "min": 0,
+                  "max": 100,
+                  "rounding": 0,
+                  "suffix": "",
+                  "placeholder": "",
+                  "numeric": false,
+                  "visible": true,
+                  "defaultMode": "Toggle"
+                },
+                {
+                  "uid": "control-384",
+                  "kind": "dropdown",
+                  "id": "Sqr7_D025",
+                  "label": "World object",
+                  "tooltip": "",
+                  "default": "CaveCart",
                   "values": [
-                    "Bring"
+                    "CaveCart",
+                    "InnerUFO",
+                    "OuterUFO",
+                    "LrgDebris",
+                    "LrgDebris2",
+                    "SmlDebris",
+                    "SmlDebris2"
                   ],
                   "dynamicPlayers": false,
                   "multi": false,
@@ -5761,10 +5374,266 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-361",
+                  "uid": "control-385",
+                  "kind": "button",
+                  "id": "",
+                  "label": "Break selected object",
+                  "tooltip": "",
+                  "values": [],
+                  "dynamicPlayers": false,
+                  "multi": false,
+                  "min": 0,
+                  "max": 100,
+                  "rounding": 0,
+                  "suffix": "",
+                  "placeholder": "",
+                  "numeric": false,
+                  "visible": true,
+                  "defaultMode": "Toggle"
+                },
+                {
+                  "uid": "control-386",
+                  "kind": "button",
+                  "id": "",
+                  "label": "Remove train",
+                  "tooltip": "",
+                  "values": [],
+                  "dynamicPlayers": false,
+                  "multi": false,
+                  "min": 0,
+                  "max": 100,
+                  "rounding": 0,
+                  "suffix": "",
+                  "placeholder": "",
+                  "numeric": false,
+                  "visible": true,
+                  "defaultMode": "Toggle"
+                }
+              ]
+            },
+            {
+              "kind": "pane",
+              "id": "pane-58",
+              "name": "Picked parts",
+              "icon": "mouse-pointer-2",
+              "controls": [
+                {
+                  "uid": "control-377",
+                  "kind": "label",
+                  "id": "",
+                  "label": "Selected Parts: 0",
+                  "tooltip": "",
+                  "values": [],
+                  "dynamicPlayers": false,
+                  "multi": false,
+                  "min": 0,
+                  "max": 100,
+                  "rounding": 0,
+                  "suffix": "",
+                  "placeholder": "",
+                  "numeric": false,
+                  "visible": true,
+                  "defaultMode": "Toggle"
+                },
+                {
+                  "uid": "control-378",
+                  "kind": "dropdown",
+                  "id": "Sqr7_D024",
+                  "label": "Part action",
+                  "tooltip": "",
+                  "default": "Noclip",
+                  "values": [
+                    "Noclip",
+                    "Kick"
+                  ],
+                  "dynamicPlayers": false,
+                  "multi": false,
+                  "min": 0,
+                  "max": 100,
+                  "rounding": 0,
+                  "suffix": "",
+                  "placeholder": "",
+                  "numeric": false,
+                  "visible": true,
+                  "defaultMode": "Toggle"
+                },
+                {
+                  "uid": "control-379",
+                  "kind": "label",
+                  "id": "",
+                  "label": "Selection highlight",
+                  "tooltip": "",
+                  "values": [],
+                  "dynamicPlayers": false,
+                  "multi": false,
+                  "min": 0,
+                  "max": 100,
+                  "rounding": 0,
+                  "suffix": "",
+                  "placeholder": "",
+                  "numeric": false,
+                  "visible": true,
+                  "defaultMode": "Toggle"
+                },
+                {
+                  "uid": "control-380",
+                  "kind": "color",
+                  "id": "Sqr7_C012",
+                  "label": "Sqr7_C012",
+                  "tooltip": "",
+                  "default": "#edc6ff",
+                  "values": [],
+                  "dynamicPlayers": false,
+                  "multi": false,
+                  "min": 0,
+                  "max": 100,
+                  "rounding": 0,
+                  "suffix": "",
+                  "placeholder": "",
+                  "numeric": false,
+                  "visible": true,
+                  "defaultMode": "Toggle",
+                  "attachTo": "control-379"
+                },
+                {
+                  "uid": "control-381",
+                  "kind": "button",
+                  "id": "",
+                  "label": "Pick and modify part",
+                  "tooltip": "",
+                  "values": [],
+                  "dynamicPlayers": false,
+                  "multi": false,
+                  "min": 0,
+                  "max": 100,
+                  "rounding": 0,
+                  "suffix": "",
+                  "placeholder": "",
+                  "numeric": false,
+                  "visible": true,
+                  "defaultMode": "Toggle"
+                },
+                {
+                  "uid": "control-382",
+                  "kind": "button",
+                  "id": "",
+                  "label": "Fix All",
+                  "tooltip": "",
+                  "values": [],
+                  "dynamicPlayers": false,
+                  "multi": false,
+                  "min": 0,
+                  "max": 100,
+                  "rounding": 0,
+                  "suffix": "",
+                  "placeholder": "",
+                  "numeric": false,
+                  "visible": true,
+                  "defaultMode": "Toggle"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "tabbox",
+          "id": "section-59",
+          "name": "WorldMapUtilities",
+          "icon": "box",
+          "side": "left",
+          "controls": [],
+          "panes": [
+            {
+              "kind": "pane",
+              "id": "pane-60",
+              "name": "Plot tools",
+              "icon": "map-pinned",
+              "controls": [
+                {
+                  "uid": "control-342",
+                  "kind": "label",
+                  "id": "",
+                  "label": "Barrier Status: Working 🔴",
+                  "tooltip": "",
+                  "values": [],
+                  "dynamicPlayers": false,
+                  "multi": false,
+                  "min": 0,
+                  "max": 100,
+                  "rounding": 0,
+                  "suffix": "",
+                  "placeholder": "",
+                  "numeric": false,
+                  "visible": true,
+                  "defaultMode": "Toggle"
+                },
+                {
+                  "uid": "control-343",
                   "kind": "toggle",
-                  "id": "Sqr7_T087",
-                  "label": "Loop All",
+                  "id": "Sqr7_T085",
+                  "label": "Disable plot barrier",
+                  "tooltip": "",
+                  "default": false,
+                  "values": [],
+                  "dynamicPlayers": false,
+                  "multi": false,
+                  "min": 0,
+                  "max": 100,
+                  "rounding": 0,
+                  "suffix": "",
+                  "placeholder": "",
+                  "numeric": false,
+                  "visible": true,
+                  "defaultMode": "Toggle"
+                },
+                {
+                  "uid": "control-344",
+                  "kind": "divider",
+                  "id": "",
+                  "label": "Action",
+                  "tooltip": "",
+                  "values": [],
+                  "dynamicPlayers": false,
+                  "multi": false,
+                  "min": 0,
+                  "max": 100,
+                  "rounding": 0,
+                  "suffix": "",
+                  "placeholder": "",
+                  "numeric": false,
+                  "visible": true,
+                  "defaultMode": "Toggle"
+                },
+                {
+                  "uid": "control-345",
+                  "kind": "dropdown",
+                  "id": "Sqr7_D020",
+                  "label": "Affected plots",
+                  "tooltip": "",
+                  "default": null,
+                  "values": [
+                    "Plot1",
+                    "Plot2",
+                    "Plot3",
+                    "Plot4",
+                    "Plot5"
+                  ],
+                  "dynamicPlayers": false,
+                  "multi": true,
+                  "min": 0,
+                  "max": 100,
+                  "rounding": 0,
+                  "suffix": "",
+                  "placeholder": "",
+                  "numeric": false,
+                  "visible": true,
+                  "defaultMode": "Toggle"
+                },
+                {
+                  "uid": "control-346",
+                  "kind": "toggle",
+                  "id": "Sqr7_T086",
+                  "label": "Disable selected areas",
                   "tooltip": "",
                   "default": false,
                   "values": [],
@@ -5783,15 +5652,118 @@ window.SQR7_MENU = {
             },
             {
               "kind": "pane",
-              "id": "pane-59",
-              "name": "Blobman",
-              "icon": "bot-message-square",
+              "id": "pane-61",
+              "name": "Slot timer",
+              "icon": "timer",
               "controls": [
                 {
-                  "uid": "control-362",
+                  "uid": "control-340",
+                  "kind": "label",
+                  "id": "",
+                  "label": "Time Left: 15:00",
+                  "tooltip": "",
+                  "values": [],
+                  "dynamicPlayers": false,
+                  "multi": false,
+                  "min": 0,
+                  "max": 100,
+                  "rounding": 0,
+                  "suffix": "",
+                  "placeholder": "",
+                  "numeric": false,
+                  "visible": true,
+                  "defaultMode": "Toggle"
+                },
+                {
+                  "uid": "control-341",
+                  "kind": "toggle",
+                  "id": "Sqr7_T084",
+                  "label": "Auto spin when ready",
+                  "tooltip": "",
+                  "default": false,
+                  "values": [],
+                  "dynamicPlayers": false,
+                  "multi": false,
+                  "min": 0,
+                  "max": 100,
+                  "rounding": 0,
+                  "suffix": "",
+                  "placeholder": "",
+                  "numeric": false,
+                  "visible": true,
+                  "defaultMode": "Toggle"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "tabbox",
+          "id": "section-62",
+          "name": "PlayerOperations",
+          "icon": "box",
+          "side": "right",
+          "controls": [],
+          "panes": [
+            {
+              "kind": "pane",
+              "id": "pane-63",
+              "name": "Direct actions",
+              "icon": "move",
+              "controls": [
+                {
+                  "uid": "control-347",
+                  "kind": "dropdown",
+                  "id": "Sqr7_D021",
+                  "label": "Player action",
+                  "tooltip": "",
+                  "default": "Bring",
+                  "values": [
+                    "Bring"
+                  ],
+                  "dynamicPlayers": false,
+                  "multi": false,
+                  "min": 0,
+                  "max": 100,
+                  "rounding": 0,
+                  "suffix": "",
+                  "placeholder": "",
+                  "numeric": false,
+                  "visible": true,
+                  "defaultMode": "Toggle"
+                },
+                {
+                  "uid": "control-348",
+                  "kind": "toggle",
+                  "id": "Sqr7_T087",
+                  "label": "Repeat for all players",
+                  "tooltip": "",
+                  "default": false,
+                  "values": [],
+                  "dynamicPlayers": false,
+                  "multi": false,
+                  "min": 0,
+                  "max": 100,
+                  "rounding": 0,
+                  "suffix": "",
+                  "placeholder": "",
+                  "numeric": false,
+                  "visible": true,
+                  "defaultMode": "Toggle"
+                }
+              ]
+            },
+            {
+              "kind": "pane",
+              "id": "pane-64",
+              "name": "Blobman",
+              "icon": "bot",
+              "controls": [
+                {
+                  "uid": "control-349",
                   "kind": "dropdown",
                   "id": "Sqr7_D022",
-                  "label": "Methods",
+                  "label": "Blobman action",
                   "tooltip": "",
                   "default": "Bring",
                   "values": [
@@ -5810,10 +5782,10 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-363",
+                  "uid": "control-350",
                   "kind": "toggle",
                   "id": "Sqr7_T088",
-                  "label": "Loop All",
+                  "label": "Repeat for all players",
                   "tooltip": "",
                   "default": false,
                   "values": [],
@@ -5829,7 +5801,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-364",
+                  "uid": "control-351",
                   "kind": "button",
                   "id": "",
                   "label": "Kick All",
@@ -5852,20 +5824,66 @@ window.SQR7_MENU = {
         },
         {
           "kind": "tabbox",
-          "id": "section-60",
-          "name": "LagsTabbox",
+          "id": "section-65",
+          "name": "SessionDiagnostics",
           "icon": "box",
           "side": "right",
           "controls": [],
           "panes": [
             {
               "kind": "pane",
-              "id": "pane-61",
-              "name": "Lines",
-              "icon": "git-branch",
+              "id": "pane-66",
+              "name": "Status",
+              "icon": "activity",
               "controls": [
                 {
-                  "uid": "control-365",
+                  "uid": "control-358",
+                  "kind": "toggle",
+                  "id": "Sqr7_T091",
+                  "label": "Detect Line Lag",
+                  "tooltip": "",
+                  "default": true,
+                  "values": [],
+                  "dynamicPlayers": false,
+                  "multi": false,
+                  "min": 0,
+                  "max": 100,
+                  "rounding": 0,
+                  "suffix": "",
+                  "placeholder": "",
+                  "numeric": false,
+                  "visible": true,
+                  "defaultMode": "Toggle"
+                },
+                {
+                  "uid": "control-372",
+                  "kind": "toggle",
+                  "id": "Sqr7_T095",
+                  "label": "Detect Packets",
+                  "tooltip": "",
+                  "default": false,
+                  "values": [],
+                  "dynamicPlayers": false,
+                  "multi": false,
+                  "min": 0,
+                  "max": 100,
+                  "rounding": 0,
+                  "suffix": "",
+                  "placeholder": "",
+                  "numeric": false,
+                  "visible": true,
+                  "defaultMode": "Toggle"
+                }
+              ]
+            },
+            {
+              "kind": "pane",
+              "id": "pane-67",
+              "name": "Lines",
+              "icon": "cable",
+              "controls": [
+                {
+                  "uid": "control-352",
                   "kind": "toggle",
                   "id": "Sqr7_T089",
                   "label": "LagServer",
@@ -5884,7 +5902,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-366",
+                  "uid": "control-353",
                   "kind": "keybind",
                   "id": "Sqr7_K031",
                   "label": "LagServer",
@@ -5900,10 +5918,10 @@ window.SQR7_MENU = {
                   "numeric": false,
                   "visible": true,
                   "defaultMode": "Toggle",
-                  "attachTo": "control-365"
+                  "attachTo": "control-352"
                 },
                 {
-                  "uid": "control-367",
+                  "uid": "control-354",
                   "kind": "divider",
                   "id": "",
                   "label": "Action",
@@ -5921,7 +5939,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-368",
+                  "uid": "control-355",
                   "kind": "slider",
                   "id": "Sqr7_S059",
                   "label": "Interval",
@@ -5940,7 +5958,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-369",
+                  "uid": "control-356",
                   "kind": "toggle",
                   "id": "Sqr7_T090",
                   "label": "Crazy Line",
@@ -5959,7 +5977,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-370",
+                  "uid": "control-357",
                   "kind": "divider",
                   "id": "",
                   "label": "Action",
@@ -5977,7 +5995,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-372",
+                  "uid": "control-359",
                   "kind": "divider",
                   "id": "",
                   "label": "Action",
@@ -5995,7 +6013,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-373",
+                  "uid": "control-360",
                   "kind": "slider",
                   "id": "Sqr7_S060",
                   "label": "Shurikens Count",
@@ -6014,7 +6032,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-374",
+                  "uid": "control-361",
                   "kind": "toggle",
                   "id": "Sqr7_T092",
                   "label": "Keep Shurikens",
@@ -6033,7 +6051,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-375",
+                  "uid": "control-362",
                   "kind": "button",
                   "id": "",
                   "label": "Stick All [Lag]",
@@ -6051,7 +6069,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-376",
+                  "uid": "control-363",
                   "kind": "keybind",
                   "id": "Sqr7_K032",
                   "label": "Sqr7_K032",
@@ -6068,18 +6086,18 @@ window.SQR7_MENU = {
                   "numeric": false,
                   "visible": true,
                   "defaultMode": "Press",
-                  "attachTo": "control-375"
+                  "attachTo": "control-362"
                 }
               ]
             },
             {
               "kind": "pane",
-              "id": "pane-62",
+              "id": "pane-68",
               "name": "Packets",
-              "icon": "binary",
+              "icon": "radio",
               "controls": [
                 {
-                  "uid": "control-377",
+                  "uid": "control-364",
                   "kind": "input",
                   "id": "Sqr7_I001",
                   "label": "Packet Args",
@@ -6098,7 +6116,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-378",
+                  "uid": "control-365",
                   "kind": "slider",
                   "id": "Sqr7_S061",
                   "label": "Packet Amount",
@@ -6117,7 +6135,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-379",
+                  "uid": "control-366",
                   "kind": "slider",
                   "id": "Sqr7_S062",
                   "label": "Send Interval",
@@ -6136,7 +6154,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-380",
+                  "uid": "control-367",
                   "kind": "label",
                   "id": "",
                   "label": "Packet Size:  MB",
@@ -6154,7 +6172,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-381",
+                  "uid": "control-368",
                   "kind": "toggle",
                   "id": "Sqr7_T093",
                   "label": "Anti Detect",
@@ -6173,7 +6191,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-382",
+                  "uid": "control-369",
                   "kind": "toggle",
                   "id": "Sqr7_T094",
                   "label": "Send Packets",
@@ -6192,7 +6210,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-383",
+                  "uid": "control-370",
                   "kind": "keybind",
                   "id": "Sqr7_K033",
                   "label": "Sqr7_K033",
@@ -6209,10 +6227,10 @@ window.SQR7_MENU = {
                   "numeric": false,
                   "visible": true,
                   "defaultMode": "Toggle",
-                  "attachTo": "control-382"
+                  "attachTo": "control-369"
                 },
                 {
-                  "uid": "control-384",
+                  "uid": "control-371",
                   "kind": "button",
                   "id": "",
                   "label": "Send Packet",
@@ -6233,12 +6251,12 @@ window.SQR7_MENU = {
             },
             {
               "kind": "pane",
-              "id": "pane-63",
+              "id": "pane-69",
               "name": "Chat",
-              "icon": "message-square-text",
+              "icon": "message-square",
               "controls": [
                 {
-                  "uid": "control-386",
+                  "uid": "control-373",
                   "kind": "label",
                   "id": "",
                   "label": "Enabling this feature may make it difficult to view chat logs!",
@@ -6256,7 +6274,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-387",
+                  "uid": "control-374",
                   "kind": "dropdown",
                   "id": "Sqr7_D023",
                   "label": "Sounds",
@@ -6308,7 +6326,7 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-388",
+                  "uid": "control-375",
                   "kind": "slider",
                   "id": "Sqr7_S063",
                   "label": "Sound Spam Interval",
@@ -6327,279 +6345,12 @@ window.SQR7_MENU = {
                   "defaultMode": "Toggle"
                 },
                 {
-                  "uid": "control-389",
+                  "uid": "control-376",
                   "kind": "toggle",
                   "id": "Sqr7_T096",
                   "label": "Sound Spam",
                   "tooltip": "",
                   "default": false,
-                  "values": [],
-                  "dynamicPlayers": false,
-                  "multi": false,
-                  "min": 0,
-                  "max": 100,
-                  "rounding": 0,
-                  "suffix": "",
-                  "placeholder": "",
-                  "numeric": false,
-                  "visible": true,
-                  "defaultMode": "Toggle"
-                }
-              ]
-            },
-            {
-              "kind": "pane",
-              "id": "pane-64",
-              "name": "Monitor",
-              "icon": "chart-line",
-              "controls": [
-                {
-                  "uid": "control-371",
-                  "kind": "toggle",
-                  "id": "Sqr7_T091",
-                  "label": "Detect Line Lag",
-                  "tooltip": "",
-                  "default": true,
-                  "values": [],
-                  "dynamicPlayers": false,
-                  "multi": false,
-                  "min": 0,
-                  "max": 100,
-                  "rounding": 0,
-                  "suffix": "",
-                  "placeholder": "",
-                  "numeric": false,
-                  "visible": true,
-                  "defaultMode": "Toggle"
-                },
-                {
-                  "uid": "control-385",
-                  "kind": "toggle",
-                  "id": "Sqr7_T095",
-                  "label": "Detect Packets",
-                  "tooltip": "",
-                  "default": false,
-                  "values": [],
-                  "dynamicPlayers": false,
-                  "multi": false,
-                  "min": 0,
-                  "max": 100,
-                  "rounding": 0,
-                  "suffix": "",
-                  "placeholder": "",
-                  "numeric": false,
-                  "visible": true,
-                  "defaultMode": "Toggle"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "kind": "tabbox",
-          "id": "section-65",
-          "name": "MapObjectCategories",
-          "icon": "box",
-          "side": "right",
-          "controls": [],
-          "panes": [
-            {
-              "kind": "pane",
-              "id": "pane-66",
-              "name": "Parts",
-              "icon": "blocks",
-              "controls": [
-                {
-                  "uid": "control-390",
-                  "kind": "label",
-                  "id": "",
-                  "label": "Selected Parts: 0",
-                  "tooltip": "",
-                  "values": [],
-                  "dynamicPlayers": false,
-                  "multi": false,
-                  "min": 0,
-                  "max": 100,
-                  "rounding": 0,
-                  "suffix": "",
-                  "placeholder": "",
-                  "numeric": false,
-                  "visible": true,
-                  "defaultMode": "Toggle"
-                },
-                {
-                  "uid": "control-391",
-                  "kind": "dropdown",
-                  "id": "Sqr7_D024",
-                  "label": "Break Mode",
-                  "tooltip": "",
-                  "default": "Noclip",
-                  "values": [
-                    "Noclip",
-                    "Kick"
-                  ],
-                  "dynamicPlayers": false,
-                  "multi": false,
-                  "min": 0,
-                  "max": 100,
-                  "rounding": 0,
-                  "suffix": "",
-                  "placeholder": "",
-                  "numeric": false,
-                  "visible": true,
-                  "defaultMode": "Toggle"
-                },
-                {
-                  "uid": "control-392",
-                  "kind": "label",
-                  "id": "",
-                  "label": "Selected Parts Color",
-                  "tooltip": "",
-                  "values": [],
-                  "dynamicPlayers": false,
-                  "multi": false,
-                  "min": 0,
-                  "max": 100,
-                  "rounding": 0,
-                  "suffix": "",
-                  "placeholder": "",
-                  "numeric": false,
-                  "visible": true,
-                  "defaultMode": "Toggle"
-                },
-                {
-                  "uid": "control-393",
-                  "kind": "color",
-                  "id": "Sqr7_C012",
-                  "label": "Sqr7_C012",
-                  "tooltip": "",
-                  "default": "#edc6ff",
-                  "values": [],
-                  "dynamicPlayers": false,
-                  "multi": false,
-                  "min": 0,
-                  "max": 100,
-                  "rounding": 0,
-                  "suffix": "",
-                  "placeholder": "",
-                  "numeric": false,
-                  "visible": true,
-                  "defaultMode": "Toggle",
-                  "attachTo": "control-392"
-                },
-                {
-                  "uid": "control-394",
-                  "kind": "button",
-                  "id": "",
-                  "label": "Break Part",
-                  "tooltip": "",
-                  "values": [],
-                  "dynamicPlayers": false,
-                  "multi": false,
-                  "min": 0,
-                  "max": 100,
-                  "rounding": 0,
-                  "suffix": "",
-                  "placeholder": "",
-                  "numeric": false,
-                  "visible": true,
-                  "defaultMode": "Toggle"
-                },
-                {
-                  "uid": "control-395",
-                  "kind": "button",
-                  "id": "",
-                  "label": "Fix All",
-                  "tooltip": "",
-                  "values": [],
-                  "dynamicPlayers": false,
-                  "multi": false,
-                  "min": 0,
-                  "max": 100,
-                  "rounding": 0,
-                  "suffix": "",
-                  "placeholder": "",
-                  "numeric": false,
-                  "visible": true,
-                  "defaultMode": "Toggle"
-                }
-              ]
-            },
-            {
-              "kind": "pane",
-              "id": "pane-67",
-              "name": "Objects",
-              "icon": "shapes",
-              "controls": [
-                {
-                  "uid": "control-396",
-                  "kind": "button",
-                  "id": "",
-                  "label": "Tsunami",
-                  "tooltip": "",
-                  "values": [],
-                  "dynamicPlayers": false,
-                  "multi": false,
-                  "min": 0,
-                  "max": 100,
-                  "rounding": 0,
-                  "suffix": "",
-                  "placeholder": "",
-                  "numeric": false,
-                  "visible": true,
-                  "defaultMode": "Toggle"
-                },
-                {
-                  "uid": "control-397",
-                  "kind": "dropdown",
-                  "id": "Sqr7_D025",
-                  "label": "Select Object",
-                  "tooltip": "",
-                  "default": "CaveCart",
-                  "values": [
-                    "CaveCart",
-                    "InnerUFO",
-                    "OuterUFO",
-                    "LrgDebris",
-                    "LrgDebris2",
-                    "SmlDebris",
-                    "SmlDebris2"
-                  ],
-                  "dynamicPlayers": false,
-                  "multi": false,
-                  "min": 0,
-                  "max": 100,
-                  "rounding": 0,
-                  "suffix": "",
-                  "placeholder": "",
-                  "numeric": false,
-                  "visible": true,
-                  "defaultMode": "Toggle"
-                },
-                {
-                  "uid": "control-398",
-                  "kind": "button",
-                  "id": "",
-                  "label": "Break Object",
-                  "tooltip": "",
-                  "values": [],
-                  "dynamicPlayers": false,
-                  "multi": false,
-                  "min": 0,
-                  "max": 100,
-                  "rounding": 0,
-                  "suffix": "",
-                  "placeholder": "",
-                  "numeric": false,
-                  "visible": true,
-                  "defaultMode": "Toggle"
-                },
-                {
-                  "uid": "control-399",
-                  "kind": "button",
-                  "id": "",
-                  "label": "Remove train",
-                  "tooltip": "",
                   "values": [],
                   "dynamicPlayers": false,
                   "multi": false,
@@ -6633,7 +6384,7 @@ window.SQR7_MENU = {
           "side": "left",
           "controls": [
             {
-              "uid": "control-158",
+              "uid": "control-160",
               "kind": "dropdown",
               "id": "Sqr7_D007",
               "label": "Select Players",
@@ -6656,7 +6407,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-159",
+              "uid": "control-161",
               "kind": "toggle",
               "id": "Sqr7_T045",
               "label": "Auto Whitelist Friends",
@@ -6675,7 +6426,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-160",
+              "uid": "control-162",
               "kind": "label",
               "id": "",
               "label": "Add Whitelisted Player",
@@ -6693,7 +6444,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-161",
+              "uid": "control-163",
               "kind": "keybind",
               "id": "Sqr7_K013",
               "label": "Sqr7_K013",
@@ -6710,28 +6461,20 @@ window.SQR7_MENU = {
               "numeric": false,
               "visible": true,
               "defaultMode": "Toggle",
-              "attachTo": "control-160"
-            },
+              "attachTo": "control-162"
+            }
+          ],
+          "panes": []
+        },
+        {
+          "kind": "group",
+          "id": "section-26",
+          "name": "Whitelist protection",
+          "icon": "shield-check",
+          "side": "right",
+          "controls": [
             {
-              "uid": "control-162",
-              "kind": "divider",
-              "id": "",
-              "label": "Action",
-              "tooltip": "",
-              "values": [],
-              "dynamicPlayers": false,
-              "multi": false,
-              "min": 0,
-              "max": 100,
-              "rounding": 0,
-              "suffix": "",
-              "placeholder": "",
-              "numeric": false,
-              "visible": true,
-              "defaultMode": "Toggle"
-            },
-            {
-              "uid": "control-163",
+              "uid": "control-164",
               "kind": "dropdown",
               "id": "Sqr7_D008",
               "label": "Anti Grab Mode",
@@ -6753,7 +6496,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-164",
+              "uid": "control-165",
               "kind": "toggle",
               "id": "Sqr7_T046",
               "label": "Anti Grab",
@@ -6772,7 +6515,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-165",
+              "uid": "control-166",
               "kind": "toggle",
               "id": "Sqr7_T047",
               "label": "Anti Burn",
@@ -6791,7 +6534,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-166",
+              "uid": "control-167",
               "kind": "toggle",
               "id": "Sqr7_T048",
               "label": "Anti Kick",
@@ -6823,13 +6566,13 @@ window.SQR7_MENU = {
       "sections": [
         {
           "kind": "group",
-          "id": "section-68",
+          "id": "section-70",
           "name": "Background",
           "icon": "image-plus",
           "side": "right",
           "controls": [
             {
-              "uid": "control-404",
+              "uid": "control-391",
               "kind": "input",
               "id": "Sqr7_I002",
               "label": "Image",
@@ -6851,13 +6594,13 @@ window.SQR7_MENU = {
         },
         {
           "kind": "group",
-          "id": "section-400",
+          "id": "section-387",
           "name": "Interface",
           "icon": "panels-top-left",
           "side": "left",
           "controls": [
             {
-              "uid": "control-401",
+              "uid": "control-388",
               "kind": "slider",
               "id": "Sqr7_S064",
               "label": "Corner Radius",
@@ -6876,7 +6619,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-402",
+              "uid": "control-389",
               "kind": "toggle",
               "id": "Sqr7_T097",
               "label": "Lock Mouse",
@@ -6895,7 +6638,7 @@ window.SQR7_MENU = {
               "defaultMode": "Toggle"
             },
             {
-              "uid": "control-403",
+              "uid": "control-390",
               "kind": "keybind",
               "id": "Sqr7_K034",
               "label": "Sqr7_K034",
@@ -6912,7 +6655,7 @@ window.SQR7_MENU = {
               "numeric": false,
               "visible": true,
               "defaultMode": "Toggle",
-              "attachTo": "control-402"
+              "attachTo": "control-389"
             }
           ],
           "panes": []
@@ -6925,35 +6668,35 @@ window.SQR7_MENU = {
           "side": "left",
           "controls": [
             {
-              "uid": "control-405",
+              "uid": "control-392",
               "kind": "color",
               "id": "demo-background",
               "label": "Background color",
               "default": "#09070d"
             },
             {
-              "uid": "control-406",
+              "uid": "control-393",
               "kind": "color",
               "id": "demo-main",
               "label": "Main color",
               "default": "#120d1a"
             },
             {
-              "uid": "control-407",
+              "uid": "control-394",
               "kind": "color",
               "id": "demo-accent",
               "label": "Accent color",
               "default": "#7d50be"
             },
             {
-              "uid": "control-408",
+              "uid": "control-395",
               "kind": "color",
               "id": "demo-outline",
               "label": "Outline color",
               "default": "#2b1e3c"
             },
             {
-              "uid": "control-409",
+              "uid": "control-396",
               "kind": "color",
               "id": "demo-text",
               "label": "Font color",
@@ -6970,38 +6713,38 @@ window.SQR7_MENU = {
           "side": "right",
           "controls": [
             {
-              "uid": "control-410",
+              "uid": "control-397",
               "kind": "input",
               "id": "demo-profile-name",
               "label": "Profile name",
               "placeholder": "My Sqr7 setup"
             },
             {
-              "uid": "control-411",
+              "uid": "control-398",
               "kind": "button",
               "label": "Save profile",
               "action": "save-profile"
             },
             {
-              "uid": "control-412",
+              "uid": "control-399",
               "kind": "button",
               "label": "Load profile",
               "action": "load-profile"
             },
             {
-              "uid": "control-413",
+              "uid": "control-400",
               "kind": "button",
               "label": "Export JSON",
               "action": "export"
             },
             {
-              "uid": "control-414",
+              "uid": "control-401",
               "kind": "button",
               "label": "Import JSON",
               "action": "import"
             },
             {
-              "uid": "control-415",
+              "uid": "control-402",
               "kind": "button",
               "label": "Restore defaults",
               "action": "reset"
@@ -7014,7 +6757,7 @@ window.SQR7_MENU = {
   ],
   "stats": {
     "tabs": 12,
-    "controls": 289,
+    "controls": 283,
     "sections": 38
   }
 };
